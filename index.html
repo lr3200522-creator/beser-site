@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בסר – עיצובי בוטיק | מגשי פירות בעיצוב אישי</title>
+<meta name="claude:search" content="A Hebrew right-to-left homepage for a boutique fruit-platter business, in deep navy with gold accents. Visitors browse platters with prices, pick an occasion, read reviews and FAQs, and send an order request through a contact form. Also a landing page, catering website or gift-platter shop.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Heebo:wght@300;400;500;700;800&family=Josefin+Sans:wght@100;400&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#111923; --surface:#1a2330; --line:#243045; --deep:#0c121a;
+  --gold:#c9a366; --gold-soft:#e0c899; --ivory:#f5efe4; --white:#fbf8f2;
+  --mist:#8e9ab3; --text-soft:#dde2ec; --tab:#a7b0bab3; --tab-on:#d39a5c;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ivory);font-family:Heebo,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{width:1200px;max-width:calc(100% - 40px);margin-inline:auto}
+.section{padding-top:140px}
+.t2{margin:0;font-weight:300;font-size:clamp(40px,4.2vw,60px);line-height:.98;color:var(--ivory)}
+.t2 b{display:block;font-weight:700;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;font-weight:500;font-size:16px;line-height:1.5;white-space:nowrap;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.btn-gold{background:var(--gold);color:var(--bg)}
+.btn-gold:hover{background:var(--gold-soft)}
+.btn-line{border:1px solid var(--gold);color:var(--gold-soft)}
+.btn-line:hover{background:var(--gold);color:var(--bg)}
+.arrow{width:18px;height:18px;flex:0 0 auto}
+.circ{display:inline-flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);flex:0 0 auto;transition:background .25s,color .25s;background:none}
+.circ:hover{background:var(--gold);color:var(--bg)}
+
+/* header */
+.header{height:100px;display:flex;align-items:center;justify-content:space-between}
+.header .side{width:540px;display:flex;align-items:center}
+.nav{gap:32px;justify-content:flex-start;font-size:16px;line-height:1.5}
+.nav a:hover{color:var(--gold-soft)}
+.actions{gap:20px;justify-content:flex-end}
+.actions .btn{height:46px;padding:0 26px}
+.phone{font-family:'Josefin Sans',sans-serif;font-size:15px;letter-spacing:1px;direction:ltr}
+.logo{width:120px;height:56px;object-fit:contain}
+
+/* hero */
+.hero{position:relative;height:clamp(560px,50vw,720px);border:1px solid var(--line);border-radius:44px;overflow:hidden;background:var(--bg)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .ov1{position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,25,35,0) 0%,rgba(17,25,35,.08) 45%,rgba(17,25,35,.55) 68%,rgba(17,25,35,.82) 100%)}
+.hero .ov2{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(180deg,rgba(17,25,35,0),rgba(17,25,35,.55))}
+.hero-copy{position:absolute;right:80px;bottom:88px;display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.eyebrow{display:flex;align-items:center;gap:14px;color:var(--gold);font-weight:500;font-size:15px;line-height:1.5}
+.eyebrow i{width:40px;height:1px;background:var(--gold)}
+.h1{margin:0;font-weight:300;font-size:clamp(52px,6.7vw,96px);line-height:.98;color:var(--white);white-space:nowrap}
+.h1 b{display:block;font-weight:700;color:var(--gold)}
+.ctas{display:flex;gap:14px}
+.ctas .btn{height:54px}
+.ctas .btn-gold{padding:0 30px}
+.ctas .btn-ghost{padding:0 28px;border:1px solid var(--ivory);color:var(--ivory)}
+.ctas .btn-ghost:hover{background:var(--ivory);color:var(--bg)}
+.dots{position:absolute;left:50%;transform:translateX(-50%);bottom:33px;display:flex;gap:8px;direction:ltr}
+.dots span{width:8px;height:8px;border-radius:50%;background:rgba(245,239,228,.35)}
+.dots span:last-child{background:var(--gold)}
+.floating{position:absolute;left:39px;bottom:85px;display:flex;flex-direction:column;gap:12px}
+.floating a{width:52px;height:52px;border-radius:50%;background:var(--bg);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;transition:background .25s}
+.floating a:hover{background:var(--surface)}
+
+/* categories */
+.cats{padding-top:200px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.cat{position:relative;height:220px;border-radius:36px;background:var(--surface);border:1px solid var(--line);color:var(--ivory);transition:transform .35s}
+.cat:hover{transform:translateY(-6px)}
+.cat .ring{position:absolute;left:26px;top:-96px;width:214px;height:214px;border:1px solid var(--gold);border-radius:50%}
+.cat .ph{position:absolute;left:29px;top:-93px;width:208px;height:208px;border-radius:50%;border:6px solid var(--bg);object-fit:cover}
+.cat .lbl{position:absolute;right:36px;bottom:36px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.cat .lbl small{font-family:'Josefin Sans',sans-serif;font-size:12px;letter-spacing:4px;color:var(--gold);direction:ltr}
+.cat .lbl strong{font-weight:700;font-size:30px;line-height:1.2}
+.cat .circ{position:absolute;left:35px;top:133px}
+.cat.gold{background:var(--gold);border-color:var(--gold);color:var(--bg)}
+.cat.gold .lbl small{color:#4b3025}
+.cat.gold .circ{border-color:var(--bg);color:var(--bg)}
+
+/* collection */
+.col-inner{display:flex;flex-direction:column;align-items:center;gap:56px}
+.col-inner .t2{align-self:flex-start}
+.grid{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.card{display:flex;flex-direction:column;transition:transform .35s}
+.card:hover{transform:translateY(-6px)}
+.card .photo{position:relative;aspect-ratio:1/1;border-radius:30px 30px 0 0;overflow:hidden}
+.card .photo img{width:100%;height:100%;object-fit:cover}
+.card .photo::after{content:"";position:absolute;left:14px;right:14px;top:14px;bottom:0;border:1px solid rgba(224,200,153,.45);border-bottom:0;border-radius:20px 20px 0 0;pointer-events:none}
+.card .info{display:flex;align-items:center;justify-content:space-between;padding:22px 26px;background:var(--surface);border:1px solid var(--line);border-top:0;border-radius:0 0 30px 30px}
+.card .info .circ{width:48px;height:48px}
+.card .name{font-weight:700;font-size:22px;line-height:1.3}
+.card .price{font-weight:500;font-size:16px;line-height:1.5;color:var(--gold);margin-top:6px}
+.more{height:50px;padding:0 28px}
+
+/* occasions */
+.occ-inner{display:flex;flex-direction:column;gap:56px}
+.occ-card{background:var(--surface);border:1px solid var(--line);border-radius:44px;padding:56px;display:flex;flex-direction:column;gap:48px}
+.feature{display:flex;align-items:center;justify-content:space-between}
+.feature .arch{width:400px;height:400px;border-radius:200px 200px 28px 28px;object-fit:cover}
+.feature .txt{width:577px;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.feature h3{margin:0;font-weight:700;font-size:40px;line-height:1.1;color:var(--gold-soft)}
+.feature p{margin:0;width:420px;font-weight:300;font-size:18px;line-height:1.5;color:var(--text-soft)}
+.feature .btn{height:50px;padding:0 28px}
+.tabs{display:flex;justify-content:space-between;align-items:center}
+.tab{display:flex;flex-direction:column;align-items:center;gap:8px;white-space:nowrap;background:none;border:0;padding:0;color:var(--tab);font-weight:500;font-size:14px;line-height:1.5;transition:color .25s}
+.tab svg{height:34px;fill:none;stroke:currentColor;stroke-width:.425;stroke-linecap:round;stroke-linejoin:round}
+.tab:hover,.tab[aria-selected="true"]{color:var(--tab-on)}
+.tab[aria-selected="true"]{font-weight:700}
+
+/* values */
+.values{padding-top:140px}
+.band{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);height:299px;padding-top:64px;margin-bottom:-84px}
+.circles{display:flex;justify-content:space-between;position:relative}
+.vc{position:relative;width:240px;height:240px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.vc::after{content:"";position:absolute;inset:12px;border-radius:50%;border:1px solid var(--gold)}
+.vc .num{font-family:'Josefin Sans',sans-serif;font-weight:100;font-size:34px;line-height:1;color:var(--gold)}
+.vc .ttl{font-weight:700;font-size:20px;line-height:1.3}
+.vc .dsc{width:150px;font-weight:300;font-size:14px;line-height:1.5}
+.vc.g1{background:var(--gold);color:var(--bg)}.vc.g2{background:var(--gold-soft);color:var(--bg)}
+.vc.g1 .num,.vc.g2 .num{color:var(--bg)}
+.vc.g1::after,.vc.g2::after{border-color:rgba(17,25,35,.35)}
+.vc.d1{background:var(--bg)}.vc.d2{background:var(--surface)}
+
+/* brand panel */
+.panel{position:relative;height:480px;border:1px solid var(--line);border-radius:44px;overflow:hidden}
+.panel>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.panel .ov{position:absolute;inset:0;background:rgba(17,25,35,.78)}
+.panel .row{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 64px}
+.panel .pp{width:230px;height:330px;border-radius:115px 115px 20px 20px;object-fit:cover}
+.mark{display:flex;flex-direction:column;align-items:center;gap:14px}
+.mark .w{font-family:Bellefair,serif;font-size:150px;line-height:.9;letter-spacing:14px;color:var(--white)}
+.mark i{width:60px;height:1px;background:var(--gold)}
+.mark .s{font-weight:500;font-size:18px;line-height:1.5;letter-spacing:8px;color:var(--gold-soft)}
+.craft{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.craft .h{display:flex;align-items:center;gap:12px;color:var(--gold);font-weight:700;font-size:22px;line-height:1.3}
+.craft .h i{width:80px;height:1px;background:var(--gold)}
+.craft p{margin:0;width:300px;font-weight:300;font-size:18px;line-height:1.5;color:var(--text-soft)}
+
+/* story */
+.story{display:flex;align-items:center;gap:80px}
+.story .txt{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.story .txt p{margin:0;width:560px;max-width:100%;font-weight:300;font-size:20px;line-height:1.5;color:var(--text-soft)}
+.story .txt .k{font-weight:500;font-size:16px;line-height:1.5;color:var(--gold)}
+.story .pics{position:relative;width:min(540px,45%);aspect-ratio:540/500;flex:0 0 auto}
+.story .a{position:absolute;left:35.93%;top:0;width:64.07%;height:82%;border-radius:999px 999px 24px 24px;object-fit:cover}
+.story .b{position:absolute;left:0;top:42%;width:46.3%;height:58%;border-radius:24px;border:8px solid var(--bg);object-fit:cover}
+
+/* clients */
+.clients{padding-top:140px;display:flex;flex-direction:column;gap:40px;overflow:hidden}
+.marquee{display:flex;width:max-content;gap:64px;animation:mq 50s linear infinite}
+.marquee.rev{animation-direction:reverse;margin-inline-start:-80px}
+.marquee img{width:95px;height:44px;object-fit:contain;opacity:.6;filter:grayscale(1);transition:opacity .25s}
+.marquee img:hover{opacity:1}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(50%)}}
+
+/* reviews */
+.rev-row{display:flex;align-items:center;gap:96px}
+.featured{flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.quote{margin:100px 0 0;width:600px;max-width:100%;font-weight:300;font-size:40px;line-height:1.35;color:var(--white);min-height:162px;transition:opacity .3s}
+.author{margin-top:32px;font-weight:700;font-size:20px;line-height:1.5;transition:opacity .3s}
+.ctrl{margin-top:48px;display:flex;gap:10px}
+.rev-pics{position:relative;width:min(470px,40%);aspect-ratio:470/540;flex:0 0 auto}
+.rev-pics .o{position:absolute;left:14.9%;top:3.7%;width:80.85%;height:96.3%;border:1px solid rgba(201,163,102,.6);border-radius:999px 999px 24px 24px}
+.rev-pics .a{position:absolute;left:19.15%;top:0;width:80.85%;height:96.3%;border-radius:999px 999px 24px 24px;object-fit:cover}
+.rev-pics .r{position:absolute;left:-1.7%;top:59.6%;width:41.7%;aspect-ratio:1;border:1px solid var(--gold);border-radius:50%}
+.rev-pics .c{position:absolute;left:-.85%;top:60.4%;width:40%;aspect-ratio:1;border-radius:50%;border:6px solid var(--bg);object-fit:cover}
+
+/* faq */
+.faq-inner{display:flex;flex-direction:column;gap:56px}
+.qa{border-bottom:1px solid var(--line)}
+.qa button{width:100%;display:flex;align-items:center;justify-content:space-between;padding:24px 0;background:none;border:0;text-align:right}
+.qa .q{font-weight:500;font-size:20px;line-height:1.4;color:var(--ivory)}
+.qa .sg{font-weight:300;font-size:22px;color:var(--gold);width:16px;text-align:center}
+.qa .a{display:none;margin:0;padding-bottom:24px;width:620px;max-width:100%;font-weight:300;font-size:18px;line-height:1.5;color:var(--mist)}
+.qa.open .a{display:block}
+
+/* contact */
+.contact{position:relative;margin-top:0;background:var(--deep);border-top:1px solid var(--surface);padding:170px 0;overflow:hidden}
+.contact .bgmark{position:absolute;left:-260px;top:-201px;width:1100px;height:1100px;opacity:.07;pointer-events:none}
+.c-row{position:relative;display:flex;align-items:flex-start;justify-content:space-between}
+.cinfo{width:520px;display:flex;flex-direction:column;align-items:flex-start;gap:28px}
+.cinfo .big{margin:0;font-weight:800;font-size:84px;line-height:.95;color:var(--white)}
+.cinfo .big span{display:block;font-weight:300;font-size:64px;color:var(--gold-soft)}
+.nums{display:flex;gap:48px;line-height:1.5}
+.nums div{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.nums small{font-size:16px;color:rgba(245,239,228,.6)}
+.nums a{font-weight:700;font-size:26px;direction:ltr}
+.mail{font-weight:500;font-size:20px;line-height:1.5;color:rgba(245,239,228,.8)}
+.meta{font-weight:300;font-size:15px;line-height:1.5;color:var(--mist)}
+.form{width:460px;background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:16px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.form h3{margin:0;font-weight:700;font-size:24px;line-height:1.3;color:#fff}
+.field{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:15px 18px;font:inherit;font-size:17px;line-height:1.5;color:var(--ivory);outline:none;transition:border-color .25s}
+.field::placeholder{color:var(--mist)}
+.field:focus{border-color:var(--gold)}
+select.field{appearance:none;-webkit-appearance:none;color:var(--mist);}
+select.field.chosen{color:var(--ivory)}
+.submit{width:100%;border:0;border-radius:14px;padding:18px 0;background:var(--gold);color:var(--bg);font-weight:700;font-size:18px;line-height:1.5;display:flex;justify-content:center;gap:10px;transition:background .25s}
+.submit:hover{background:var(--gold-soft)}
+.sent{display:none;color:var(--gold-soft);font-size:16px;line-height:1.5}
+
+/* footer */
+footer{background:var(--deep);border-top:1px solid var(--line);padding-top:56px;display:flex;flex-direction:column;align-items:center;gap:28px}
+.fnav{display:flex;gap:36px;flex-wrap:wrap;justify-content:center;font-size:16px;line-height:1.5;color:var(--text-soft)}
+.fnav a:hover{color:var(--gold-soft)}
+.fbot{border-top:1px solid var(--surface);padding:22px 0 28px;display:flex;justify-content:space-between;font-weight:300;font-size:14px;line-height:1.5;color:var(--mist)}
+
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+
+
+/* ---------- motion ---------- */
+:root{--ease:cubic-bezier(.2,.7,.2,1)}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(201,163,102,.45)}60%{box-shadow:0 0 0 12px rgba(201,163,102,0)}}
+.hero>img{animation:zoom 2.6s var(--ease) both;will-change:transform}
+.hero-copy>*{animation:up .9s var(--ease) both}
+.hero-copy>:nth-child(1){animation-delay:.25s}.hero-copy>:nth-child(2){animation-delay:.4s}.hero-copy>:nth-child(3){animation-delay:.6s}
+.floating a{animation:up .8s var(--ease) both .8s}.floating a+a{animation-delay:.9s}
+.floating a:first-child{animation:up .8s var(--ease) .8s both,pulse 2.8s ease-out 2s infinite}
+.header{animation:up .7s var(--ease) both}
+.js [data-r]{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.js [data-r].in{opacity:1;transform:none}
+.js .vc[data-r]{transform:translateY(34px) scale(.9)}.js .vc[data-r].in{transform:none}
+.js .mark[data-r] .w{letter-spacing:44px;transition:letter-spacing 1.4s var(--ease) .2s}
+.js .mark[data-r].in .w{letter-spacing:14px}
+.js .t2[data-r] b{display:block;opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease) .18s,transform .9s var(--ease) .18s}
+.js .t2[data-r].in b{opacity:1;transform:none}
+.cat .ph{transition:rotate .7s var(--ease),scale .7s var(--ease)}
+.cat:hover .ph{rotate:-8deg;scale:1.04}
+.cat .ring{transition:scale .7s var(--ease)}.cat:hover .ring{scale:1.06}
+.card .photo img{transition:transform 1.1s var(--ease)}
+.card:hover .photo img{transform:scale(1.07)}
+.card .circ,.cat .circ{transition:background .3s,color .3s,transform .3s}
+.card:hover .circ,.cat:hover .circ{transform:translateX(-4px)}
+.btn .arrow{transition:transform .3s var(--ease)}
+.btn:hover .arrow{transform:translateX(-5px)}
+.feature .arch,.feature h3,.feature p{transition:opacity .35s}
+.feature.swap .arch,.feature.swap h3{opacity:.25}
+.contact .bgmark{animation:spin 160s linear infinite}
+.rev-pics .a,.rev-pics .c{transition:transform 1.2s var(--ease)}
+.rev-row:hover .rev-pics .c{transform:rotate(-10deg)}
+.qa .a{animation:up .5s var(--ease)}
+.vc{transition:transform .5s var(--ease)}.vc.in:hover{transform:translateY(-8px)}
+header.header{transition:box-shadow .3s}
+.scrolled header.header{box-shadow:0 10px 30px rgba(0,0,0,.35)}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js [data-r],.js .t2[data-r] b{opacity:1!important;transform:none!important}
+  .js .mark[data-r] .w{letter-spacing:14px}
+}
+
+/* menu button (mobile) */
+.menu-btn{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:none;align-items:center;justify-content:center;color:var(--ivory)}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:18px;height:1.5px;background:currentColor;position:relative;transition:transform .3s,background .3s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.menu-open .menu-btn span{background:transparent}.menu-open .menu-btn span::before{transform:translateY(6px) rotate(45deg)}.menu-open .menu-btn span::after{transform:translateY(-6px) rotate(-45deg)}
+.drawer{display:none}
+
+/* laptop / tablet landscape */
+@media (max-width:1240px){
+  .header .side{width:auto;flex:1}
+  .nav{gap:24px}
+  .story,.rev-row{gap:56px}
+  .feature{gap:40px}.feature .txt{width:auto;flex:1}
+  .feature .arch{width:clamp(280px,34vw,400px);height:auto;aspect-ratio:1}
+  .circles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));justify-items:center;gap:16px}
+  .vc{width:min(240px,100%);height:auto;aspect-ratio:1}
+  .tabs{overflow-x:auto;justify-content:flex-start;gap:26px;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
+  .tab{flex:0 0 auto;scroll-snap-align:start}
+}
+/* tablet */
+@media (max-width:1024px){
+  .section,.values,.clients{padding-top:110px}
+  .hero-copy{right:48px;bottom:72px}
+  .cats{gap:20px;padding-top:180px}
+  .cat .ph,.cat .ring{transform:scale(.82);transform-origin:left top}
+  .cat .lbl strong{font-size:24px}
+  .grid{gap:20px}
+  .card .info{padding:18px 20px}.card .name{font-size:19px}
+  .circles{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+  .band{height:auto;padding:56px 0 120px}
+  .panel .row{padding:0 40px}.mark .w{font-size:110px}.panel .pp{width:190px;height:280px}
+  .craft p{width:240px}
+  .story{flex-direction:column-reverse;align-items:stretch}
+  .story .txt{width:100%;flex:none}.story .txt p{width:auto;max-width:640px}
+  .story .pics{width:min(540px,100%);align-self:center}
+  .rev-row{flex-direction:column-reverse;align-items:stretch}
+  .rev-pics{width:min(400px,80%);align-self:center}
+  .quote{margin-top:48px;min-height:0}
+  .c-row{flex-direction:column;align-items:stretch;gap:56px}
+  .cinfo,.form{width:100%;max-width:640px}
+  .form{align-self:center}
+  .contact{padding:120px 0}
+  .contact .bgmark{width:800px;height:800px;left:-300px}
+}
+/* phone & small tablet */
+@media (max-width:900px){
+  .wrap{max-width:calc(100% - 32px)}
+  .header{height:76px}
+  .header .nav{display:none}
+  .phone{display:none}
+  .menu-btn{display:inline-flex}
+  .actions{gap:10px}
+  .actions .btn{height:42px;padding:0 20px;font-size:15px}
+  .logo{width:96px;height:46px}
+  .drawer{display:block;position:fixed;inset:76px 0 auto 0;z-index:40;background:rgba(12,18,26,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px 16px 24px;transform:translateY(-12px);opacity:0;visibility:hidden;transition:opacity .3s,transform .3s,visibility .3s}
+  .menu-open .drawer{opacity:1;transform:none;visibility:visible}
+  .drawer a{display:block;padding:16px 4px;font-size:20px;border-bottom:1px solid var(--line)}
+  .drawer a:last-child{border:0}
+  header.header{position:sticky;top:0;z-index:50;background:rgba(17,25,35,.92);backdrop-filter:blur(8px);max-width:none;width:100%;padding-inline:16px}
+  .section,.values,.clients{padding-top:88px}
+  .hero{height:auto;min-height:560px;border-radius:28px;display:flex;align-items:flex-end}
+  .hero>img{object-position:40% 50%}
+  .hero .ov1{background:linear-gradient(180deg,rgba(17,25,35,0) 25%,rgba(17,25,35,.65) 55%,rgba(17,25,35,.95) 100%)}
+  .hero .ov2{display:none}
+  .hero-copy{position:relative;right:auto;bottom:auto;padding:200px 22px 90px;gap:18px;width:100%}
+  .h1{white-space:normal}
+  .ctas{flex-wrap:wrap;gap:10px}.ctas .btn{height:50px;flex:1 1 auto}
+  .floating{left:18px;bottom:22px;flex-direction:row}
+  .floating a{width:46px;height:46px}
+  .dots{left:auto;right:24px;bottom:40px;transform:none}
+  .cats{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:120px 20px;padding-top:150px}
+  .cat .ph,.cat .ring{transform:none}
+  .cat .lbl strong{font-size:28px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .card .photo{border-radius:22px 22px 0 0}.card .photo::after{left:8px;right:8px;top:8px;border-radius:16px 16px 0 0}
+  .card .info{padding:14px;border-radius:0 0 22px 22px}.card .info .circ{display:none}
+  .card .name{font-size:16px}.card .price{font-size:14px;margin-top:2px}
+  .occ-inner,.col-inner,.faq-inner{gap:36px}
+  .occ-card{padding:20px;border-radius:28px;gap:28px}
+  .feature{flex-direction:column;align-items:stretch;gap:24px}
+  .feature .arch{width:100%}
+  .feature h3{font-size:32px}.feature p{width:auto;font-size:17px}
+  .tabs{overflow-x:auto;justify-content:flex-start;gap:22px;padding:4px 2px 10px;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{scroll-snap-align:start;flex:0 0 auto}
+  .band{padding:44px 0 110px}
+  .circles{gap:14px}
+  .vc{gap:4px}.vc::after{inset:8px}
+  .vc .num{font-size:26px}.vc .ttl{font-size:16px}.vc .dsc{width:80%;font-size:12px}
+  .panel{height:auto;border-radius:28px}
+  .panel .row{position:relative;flex-direction:column;gap:28px;padding:48px 24px}
+  .mark .w{font-size:96px}
+  .craft{align-items:center;text-align:center}.craft p{width:auto}
+  .story .txt p{font-size:18px}
+  .quote{font-size:clamp(24px,6.6vw,30px)}
+  .rev-pics{width:min(340px,86%)}
+  .marquee{gap:40px}
+  .contact{padding:88px 0}
+  .contact .bgmark{width:600px;height:600px;left:-260px;top:-120px}
+  .cinfo .big{font-size:clamp(48px,14vw,64px)}.cinfo .big span{font-size:clamp(36px,10.5vw,48px)}
+  .nums{flex-wrap:wrap;gap:16px 36px}.nums a{font-size:24px}
+  .meta{font-size:14px}
+  .form{padding:24px;border-radius:22px}
+  .fnav{gap:14px 24px;padding-inline:16px}
+  .fbot{flex-direction:column;align-items:center;gap:6px;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap header">
+  <nav class="side nav" aria-label="ניווט ראשי">
+    <a href="#collection">המגשים ‹</a><a href="#occasions">אירועים</a><a href="#story">הסיפור שלנו</a><a href="#faq">שאלות נפוצות</a>
+  </nav>
+  <a href="#" aria-label="בסר – עיצובי בוטיק, לדף הבית"><img class="logo" src="assets/logo.png" alt="Beser עיצובי בוטיק"></a>
+  <div class="side actions">
+    <a class="phone" href="tel:0587688988">058-7688988</a>
+    <a class="btn btn-gold" href="#contact">להזמנה</a>
+    <button class="menu-btn" id="menuBtn" aria-label="תפריט" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="תפריט נייד"><a href="#collection">המגשים</a><a href="#occasions">אירועים</a><a href="#story">הסיפור שלנו</a><a href="#faq">שאלות נפוצות</a><a href="#contact">צרו קשר</a><a href="tel:0587688988">058-7688988</a></nav>
+
+<main>
+<section class="wrap" aria-label="פתיח">
+  <div class="hero">
+    <img src="assets/hero.jpg" alt="מגש פירות על מעמד קומות עם יין ופרלינים" fetchpriority="high">
+    <div class="ov1"></div><div class="ov2"></div>
+    <div class="hero-copy">
+      <div class="eyebrow"><i></i>עיצובי בוטיק · כשר למהדרין</div>
+      <h1 class="h1">מגשי פירות<b>בעיצוב אישי</b></h1>
+      <div class="ctas">
+        <a class="btn btn-ghost" href="#collection">לכל המגשים</a>
+        <a class="btn btn-gold" href="#contact">להזמנת מגש<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+      </div>
+    </div>
+    <div class="dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    <div class="floating">
+      <a href="https://wa.me/972587688988" aria-label="וואטסאפ"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0C899" stroke-width="1.4" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.2 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.3-1.8-1-1 .8a4 4 0 0 1-2.2-2.2l.8-1-1-1.8z"/></svg></a>
+      <a href="tel:0587688988" aria-label="התקשרו"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E0C899" stroke-width="1.4" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap cats" aria-label="קטגוריות">
+  <a data-r class="cat" href="#collection"><span class="ring"></span><img class="ph" src="assets/p12.jpg" alt=""><span class="lbl"><small>01 · FRUIT</small><strong>מגשי פירות</strong></span><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+  <a data-r class="cat" href="#collection"><span class="ring"></span><img class="ph" src="assets/wine.jpg" alt=""><span class="lbl"><small>02 · WINE</small><strong>פירות ויין</strong></span><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+  <a data-r class="cat gold" href="#collection"><span class="ring"></span><img class="ph" src="assets/choc.jpg" alt=""><span class="lbl"><small>03 · CHOCOLATE</small><strong>פירות ושוקולד</strong></span><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+</section>
+
+<section class="wrap section" id="collection">
+  <div class="col-inner">
+    <h2 class="t2" data-r>מגשים<b>שעושים רושם</b></h2>
+    <div class="grid"><a data-r class="card" href="#contact"><div class="photo"><img src="assets/p12.jpg" alt="מגש פירות 12" loading="lazy"></div><div class="info"><div><div class="name">מגש פירות 12</div><div class="price"><bdi dir="ltr">250 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></a><a data-r class="card" href="#contact"><div class="photo"><img src="assets/p14.jpg" alt="מגש פירות 14" loading="lazy"></div><div class="info"><div><div class="name">מגש פירות 14</div><div class="price"><bdi dir="ltr">350 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></a><a data-r class="card" href="#contact"><div class="photo"><img src="assets/p16.jpg" alt="מגש פירות 16" loading="lazy"></div><div class="info"><div><div class="name">מגש פירות 16</div><div class="price"><bdi dir="ltr">450 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></a><a data-r class="card" href="#contact"><div class="photo"><img src="assets/tiered.jpg" alt="מגש מדרגות" loading="lazy"></div><div class="info"><div><div class="name">מגש מדרגות</div><div class="price"><bdi dir="ltr">550–1200 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></a><a data-r class="card" href="#contact"><div class="photo"><img src="assets/combined.jpg" alt="מגש משולב" loading="lazy"></div><div class="info"><div><div class="name">מגש משולב</div><div class="price"><bdi dir="ltr">800–1100 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></a><a data-r class="card" href="#contact"><div class="photo"><img src="assets/oval.jpg" alt="מגש מחולק אובלי" loading="lazy"></div><div class="info"><div><div class="name">מגש מחולק אובלי</div><div class="price"><bdi dir="ltr">350 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></a><a data-r class="card" href="#contact"><div class="photo"><img src="assets/choc.jpg" alt="פירות ושוקולד" loading="lazy"></div><div class="info"><div><div class="name">פירות ושוקולד</div><div class="price"><bdi dir="ltr">300–450 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></a><a data-r class="card" href="#contact"><div class="photo"><img src="assets/nuts.jpg" alt="פירות ופיצוחים" loading="lazy"></div><div class="info"><div><div class="name">פירות ופיצוחים</div><div class="price"><bdi dir="ltr">450–550 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></a><a data-r class="card" href="#contact"><div class="photo"><img src="assets/wine.jpg" alt="פירות ויין" loading="lazy"></div><div class="info"><div><div class="name">פירות ויין</div><div class="price"><bdi dir="rtl">לפי תקציב</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></a></div>
+    <a data-r class="btn btn-line more" href="#contact">לצפייה בעוד מוצרים</a>
+  </div>
+</section>
+
+<section class="wrap section" id="occasions">
+  <div class="occ-inner">
+    <h2 class="t2" data-r>לכל רגע<b>שרוצים לחגוג</b></h2>
+    <div class="occ-card" data-r>
+      <div class="feature">
+        <img class="arch" src="assets/tiered.jpg" alt="מגש מדרגות עם פרלינים, פירות ופיצוחים">
+        <div class="txt">
+          <h3 id="occTitle">לבר מצווה</h3>
+          <p>מגש מרשים לשמחה, לקבלת הפנים ולשולחן הכיבוד. בוחרים גודל ותוספות, ואנחנו מעצבים את המגש בעבודת יד.</p>
+          <a class="btn btn-line" href="#contact"><span id="occBtn">להזמנת מגש לבר מצווה</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="tabs" role="tablist" aria-label="סוג האירוע"><button class="tab" role="tab" aria-selected="false" data-name="חגים ומועדים"><svg viewBox="0 0 34 34" width="34" aria-hidden="true"><path d="M14.6625 10.625C11.2625 10.625 7.65004 13.8125 7.43754 18.275C7.01254 23.375 10.8375 27.625 16.7875 27.8375C22.7375 28.05 26.5625 24.0125 26.5625 18.9125C26.5625 14.45 23.375 10.8375 19.55 10.625"/><path d="M14.6625 10.625L13.8125 7.43745L15.9375 8.49995L17 5.94995L18.0625 8.49995L20.4 7.43745L19.55 10.625C18.0625 11.475 16.15 11.475 14.6625 10.625Z"/><path d="M20.4 11.9C20.825 8.71248 23.5875 7.43748 26.775 7.86248C26.35 10.8375 23.8 12.9625 20.4 11.9Z"/></svg><span>חגים ומועדים</span></button><button class="tab" role="tab" aria-selected="true" data-name="בר מצווה"><svg viewBox="0 0 34 34" width="34" aria-hidden="true"><path d="M20.825 22.3125C19.55 22.525 18.275 23.1625 17 24.0125C13.8125 21.8875 10.4125 21.25 6.58752 21.8875V9.35001C10.2 8.71251 13.8125 9.13751 17 11.2625M17 11.2625C20.1875 9.13751 23.8 8.71251 27.4125 9.35001V21.8875C26.35 21.675 25.075 21.675 23.8 21.8875M17 11.2625V24.0125"/><path d="M6.58752 10.4126L5.52502 10.6251V23.1626C9.77502 22.5251 13.6 23.3751 17 25.2876C18.275 24.4376 19.55 23.8001 20.825 23.5876M23.8 23.1626C25.5 22.9501 26.9875 22.9501 28.475 23.1626V10.6251L27.4125 10.4126"/><path d="M21.4625 9.9875V25.5L22.525 24.4375L23.5875 25.5V9.5625"/></svg><span>בר מצווה</span></button><button class="tab" role="tab" aria-selected="false" data-name="חתונה"><svg viewBox="0 0 36 34" width="36" aria-hidden="true"><path d="M17.3835 22.7502C16.0055 23.4143 14.4111 23.5569 12.9256 23.1488C11.4402 22.7407 10.1755 21.8128 9.38959 20.5543C8.60369 19.2958 8.35577 17.8015 8.69642 16.3763C9.03707 14.951 9.94061 13.7022 11.2227 12.8846C12.5049 12.067 14.069 11.7421 15.596 11.9763C17.123 12.2105 18.4979 12.986 19.4403 14.1448C20.3826 15.3036 20.8213 16.7582 20.667 18.212C20.5127 19.6658 19.7769 21.0092 18.6097 21.9682"/><path d="M18.6165 12.5248C19.9945 11.8607 21.5889 11.7182 23.0744 12.1263C24.5598 12.5343 25.8245 13.4623 26.6104 14.7208C27.3963 15.9793 27.6442 17.4736 27.3036 18.8988C26.9629 20.324 26.0594 21.5728 24.7773 22.3905C23.4952 23.2081 21.931 23.533 20.404 23.2988C18.877 23.0646 17.5021 22.289 16.5597 21.1303C15.6174 19.9715 15.1787 18.5169 15.333 17.0631C15.4873 15.6093 16.2231 14.2658 17.3903 13.3068"/><path d="M24.75 7.4375C24.75 8.5 25.2 8.925 26.325 8.925C25.2 8.925 24.75 9.35 24.75 10.4125C24.75 9.35 24.3 8.925 23.175 8.925C24.3 8.925 24.75 8.5 24.75 7.4375Z"/></svg><span>חתונה</span></button><button class="tab" role="tab" aria-selected="false" data-name="ברית"><svg viewBox="0 0 28 34" width="28" aria-hidden="true"><g stroke="none" fill="currentColor"><path d="M13.5526 17.7964C13.503 17.6898 13.3854 17.659 13.2898 17.7274C13.1943 17.7959 13.157 17.9379 13.2066 18.0444L13.3796 17.9204L13.5526 17.7964ZM15.8342 23.695C15.8838 23.8016 16.0014 23.8325 16.097 23.764C16.1925 23.6955 16.2298 23.5536 16.1803 23.447L16.0073 23.571L15.8342 23.695ZM15.1748 16.6336C15.1253 16.527 15.0076 16.4961 14.9121 16.5646C14.8165 16.6331 14.7792 16.775 14.8288 16.8816L15.0018 16.7576L15.1748 16.6336ZM17.4565 22.5322C17.506 22.6388 17.6237 22.6697 17.7192 22.6012C17.8148 22.5327 17.8521 22.3908 17.8025 22.2842L17.6295 22.4082L17.4565 22.5322ZM13.3796 17.9204L13.2066 18.0444L15.8342 23.695L16.0073 23.571L16.1803 23.447L13.5526 17.7964L13.3796 17.9204ZM15.0018 16.7576L14.8288 16.8816L17.4565 22.5322L17.6295 22.4082L17.8025 22.2842L15.1748 16.6336L15.0018 16.7576Z"/><path d="M19.4641 23.1921L19.2913 23.3167C19.4585 23.6782 19.4427 24.1454 19.2551 24.6247C19.0675 25.1041 18.712 25.5809 18.2277 25.9301L18.317 26.1234L18.4063 26.3166C18.9584 25.9186 19.378 25.3655 19.6055 24.784C19.8331 24.2023 19.8726 23.5776 19.6369 23.0675L19.4641 23.1921ZM18.317 26.1234L18.2277 25.9301C17.7433 26.2794 17.235 26.4255 16.8088 26.3887C16.3826 26.3519 16.0507 26.1354 15.8836 25.7739L15.7109 25.8984L15.5381 26.023C15.7739 26.5331 16.2269 26.8027 16.744 26.8473C17.261 26.8919 17.8543 26.7147 18.4063 26.3166L18.317 26.1234ZM15.7109 25.8984L15.8836 25.7739C15.7165 25.4123 15.7323 24.9451 15.9199 24.4658C16.1075 23.9864 16.4629 23.5097 16.9473 23.1604L16.8579 22.9672L16.7686 22.7739C16.2165 23.172 15.797 23.7251 15.5694 24.3066C15.3418 24.8882 15.3023 25.5129 15.5381 26.023L15.7109 25.8984ZM16.8579 22.9672L16.9473 23.1604C17.4316 22.8112 17.9399 22.6651 18.3662 22.7019C18.7923 22.7387 19.1242 22.9552 19.2913 23.3167L19.4641 23.1921L19.6369 23.0675C19.4011 22.5575 18.9481 22.2879 18.431 22.2432C17.914 22.1986 17.3207 22.3758 16.7686 22.7739L16.8579 22.9672Z"/><path d="M16.2053 8.73394L16.0326 8.85861C17.2895 11.5804 16.3401 15.2069 13.9131 16.9588L14.0023 17.1521L14.0916 17.3454C16.71 15.4553 17.7332 11.544 16.378 8.60927L16.2053 8.73394ZM14.0023 17.1521L13.9131 16.9588C11.486 18.7107 8.49937 17.9254 7.24248 15.2036L7.06977 15.3283L6.89706 15.4529C8.25226 18.3876 11.4732 19.2354 14.0916 17.3454L14.0023 17.1521ZM7.06977 15.3283L7.24248 15.2036C5.98558 12.4818 6.93494 8.85533 9.36199 7.10342L9.27272 6.91012L9.18346 6.71683C6.56509 8.60685 5.54185 12.5182 6.89706 15.4529L7.06977 15.3283ZM9.27272 6.91012L9.36199 7.10342C11.789 5.3515 14.7757 6.13681 16.0326 8.85861L16.2053 8.73394L16.378 8.60927C15.0228 5.6746 11.8018 4.8268 9.18346 6.71683L9.27272 6.91012Z"/><path d="M6.66765 13.088C6.56095 13.0828 6.46284 13.1812 6.44853 13.3078C6.43421 13.4343 6.5091 13.5411 6.6158 13.5463L6.64173 13.3171L6.66765 13.088ZM15.2047 7.39287C15.2544 7.27562 15.2173 7.14175 15.1219 7.09386C15.0264 7.04597 14.9087 7.10221 14.8589 7.21946L15.0318 7.30617L15.2047 7.39287ZM7.27803 15.169C7.17164 15.1612 7.07203 15.2574 7.05553 15.3838C7.03903 15.5102 7.11189 15.619 7.21828 15.6268L7.24815 15.3979L7.27803 15.169ZM16.3554 9.08058C16.4032 8.96237 16.3637 8.82968 16.2672 8.7842C16.1707 8.73872 16.0538 8.79768 16.006 8.91589L16.1807 8.99823L16.3554 9.08058ZM6.64173 13.3171L6.6158 13.5463C8.16137 13.6212 9.95121 12.9182 11.5249 11.7908C13.0987 10.6633 14.4841 9.09127 15.2047 7.39287L15.0318 7.30617L14.8589 7.21946C14.1858 8.80607 12.871 10.3119 11.3454 11.4049C9.81986 12.4979 8.11149 13.1579 6.66765 13.088L6.64173 13.3171ZM7.24815 15.3979L7.21828 15.6268C8.86408 15.7468 10.7818 15.0099 12.4624 13.8058C14.1431 12.6017 15.6163 10.9093 16.3554 9.08058L16.1807 8.99823L16.006 8.91589C15.3142 10.6276 13.9142 12.2512 12.2829 13.4199C10.6516 14.5886 8.81855 15.2813 7.27803 15.169L7.24815 15.3979Z"/></g></svg><span>ברית</span></button><button class="tab" role="tab" aria-selected="false" data-name="פורים"><svg viewBox="0 0 34 34" width="34" aria-hidden="true"><path d="M23.5875 18.9126L26.775 28.0501"/><path d="M6.375 9.98743C9.775 9.13743 14.025 9.98743 17 12.3249C19.975 9.98743 24.225 9.13743 27.625 9.98743L26.5625 15.2999C26.1375 18.0624 24.225 19.9749 21.675 19.9749C19.3375 19.9749 18.0625 18.4874 17 16.5749C15.9375 18.4874 14.6625 19.9749 12.325 19.9749C9.775 19.9749 7.8625 18.0624 7.4375 15.2999L6.375 9.98743Z"/><path d="M9.34998 13.6C11.2625 12.5375 13.6 13.3875 15.0875 14.875C13.175 16.7875 10.625 16.3625 9.34998 13.6Z"/><path d="M24.65 13.6C22.7375 12.5375 20.4 13.3875 18.9125 14.875C20.825 16.7875 23.375 16.3625 24.65 13.6Z"/></svg><span>פורים</span></button><button class="tab" role="tab" aria-selected="false" data-name="ליולדת"><svg viewBox="0 0 40 34" width="40" aria-hidden="true"><path d="M8.5 16.15C8.5 11.05 12.75 7.01245 19 7.01245V16.15"/><path d="M12 16.15C12 12.1125 14.75 8.92495 19 7.01245"/><path d="M28.25 16.15L30.5 11.05H33.25"/><path d="M7.5 16.1499H29C28.25 19.5499 25.75 21.4624 21.75 21.4624H14.75C10.75 21.4624 8.25 19.5499 7.5 16.1499Z"/><path d="M14.5 21.4624L23.5 24.6499M22.25 21.4624L13.5 24.6499"/><path d="M14.75 25.5C14.75 26.6736 13.6307 27.625 12.25 27.625C10.8693 27.625 9.75 26.6736 9.75 25.5C9.75 24.3264 10.8693 23.375 12.25 23.375C13.6307 23.375 14.75 24.3264 14.75 25.5Z"/><path d="M27.25 25.5C27.25 26.6736 26.1307 27.625 24.75 27.625C23.3693 27.625 22.25 26.6736 22.25 25.5C22.25 24.3264 23.3693 23.375 24.75 23.375C26.1307 23.375 27.25 24.3264 27.25 25.5Z"/></svg><span>ליולדת</span></button><button class="tab" role="tab" aria-selected="false" data-name="לשבת"><svg viewBox="0 0 35 34" width="35" aria-hidden="true"><path d="M12.0313 6.1626C11.8125 7.4376 10.7188 8.2876 10.7188 9.1376C10.7188 10.8376 13.3438 10.8376 13.3438 9.1376C13.3438 8.0751 12.4688 7.2251 12.0313 6.1626Z"/><path d="M10.7188 11.9001H13.3438V18.7001H10.7188V11.9001Z"/><path d="M9.1875 18.7002H14.875C14.6562 20.1877 13.5625 21.0377 12.0312 21.0377C10.5 21.0377 9.40625 20.1877 9.1875 18.7002Z"/><path d="M12.0312 21.0376V24.8626M12.0312 24.8626C12.0312 26.5626 10.5 27.4126 8.53125 27.8376H15.5312C13.5625 27.4126 12.0312 26.5626 12.0312 24.8626Z"/><path d="M22.9688 9.5625C22.75 10.8375 21.6562 11.6875 21.6562 12.5375C21.6562 14.2375 24.2813 14.2375 24.2813 12.5375C24.2813 11.475 23.4063 10.625 22.9688 9.5625Z"/><path d="M21.6562 15.3H24.2813V20.825H21.6562V15.3Z"/><path d="M20.125 20.825H25.8125C25.5938 22.3125 24.5 23.1625 22.9688 23.1625C21.4375 23.1625 20.3438 22.3125 20.125 20.825Z"/><path d="M22.9688 23.1626V24.8626M22.9688 24.8626C22.9688 26.5626 21.4375 27.4126 19.4688 27.8376H26.4688C24.5 27.4126 22.9688 26.5626 22.9688 24.8626Z"/></svg><span>לשבת</span></button><button class="tab" role="tab" aria-selected="false" data-name="ישיבת צוות"><svg viewBox="0 0 34 34" width="34" aria-hidden="true"><path d="M13.8125 12.7502C12.1125 10.8377 15.0875 9.9877 13.8125 8.0752"/><path d="M17 12.3251C15.3 10.4126 18.275 9.1376 17 7.2251"/><path d="M20.1875 12.7502C18.4875 10.8377 21.4625 9.9877 20.1875 8.0752"/><path d="M10.2 23.1626C6.16249 24.0126 7.22499 25.5001 11.2625 26.3501C14.6625 26.9876 19.3375 26.9876 22.7375 26.3501C26.775 25.5001 27.8375 24.0126 23.8 23.1626"/><path d="M22.525 16.575H23.8C26.5625 16.575 26.5625 20.4 23.8 20.825H21.8875"/><path d="M10.4125 15.3H22.7375L21.8875 20.6125C21.4625 22.95 19.975 24.225 17.6375 24.225H15.5125C13.175 24.225 11.6875 22.95 11.2625 20.6125L10.4125 15.3Z"/></svg><span>ישיבת צוות</span></button><button class="tab" role="tab" aria-selected="false" data-name="הוקרה ותודה"><svg viewBox="0 0 34 34" width="34" aria-hidden="true"><path d="M9.5625 16.7876V25.2876C9.5625 25.8543 9.84583 26.1376 10.4125 26.1376H23.5875C24.1542 26.1376 24.4375 25.8543 24.4375 25.2876V16.7876"/><path d="M8.925 13.8125H25.075C25.3097 13.8125 25.5 14.0028 25.5 14.2375V16.3625C25.5 16.5972 25.3097 16.7875 25.075 16.7875H8.925C8.69028 16.7875 8.5 16.5972 8.5 16.3625V14.2375C8.5 14.0028 8.69028 13.8125 8.925 13.8125Z"/><path d="M16.15 13.8125V26.1375M17.85 13.8125V26.1375"/><path d="M17 13.8126C14.45 13.8126 11.2625 12.5376 11.2625 10.4126C11.2625 8.92505 12.75 8.28755 14.025 9.13755C15.5125 10.2001 16.3625 12.1126 17 13.8126Z"/><path d="M17 13.8126C19.55 13.8126 22.7375 12.5376 22.7375 10.4126C22.7375 8.92505 21.25 8.28755 19.975 9.13755C18.4875 10.2001 17.6375 12.1126 17 13.8126Z"/></svg><span>הוקרה ותודה</span></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="values" aria-label="למה בסר">
+  <div class="band"><div class="wrap"><h2 class="t2" data-r>למה<b>בסר</b></h2></div></div>
+  <div class="wrap circles">
+    <div data-r class="vc g1"><span class="num">01</span><span class="ttl">עין אומנותית</span><span class="dsc">כל מגש מעוצב ביד, בקו נקי ומדויק</span></div>
+    <div data-r class="vc d1"><span class="num">02</span><span class="ttl">טריות ללא פשרות</span><span class="dsc">פירות העונה, בלי קיצורי דרך</span></div>
+    <div data-r class="vc d2"><span class="num">03</span><span class="ttl">כשרות מהודרת</span><span class="dsc">בד״ץ העדה החרדית על כל המוצרים</span></div>
+    <div data-r class="vc g2"><span class="num">04</span><span class="ttl">עד הבית</span><span class="dsc">משלוחים לכל חלקי הארץ</span></div>
+  </div>
+</section>
+
+<section class="wrap section" aria-label="האומנות">
+  <div class="panel" data-r>
+    <img src="assets/brand.jpg" alt="">
+    <div class="ov"></div>
+    <div class="row">
+      <img class="pp" src="assets/hero.jpg" alt="מגש פירות על מעמד קומות" loading="lazy">
+      <div class="mark" data-r><span class="w">בסר</span><i></i><span class="s">עיצובי בוטיק</span></div>
+      <div class="craft"><div class="h">האומנות<i></i></div><p>כל מגש מעוצב ביד, בקו נקי ומדויק. פירות העונה, יין, פרלינים ופיצוחים, בהרכב שמתאים בדיוק לרגע שחוגגים.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" id="story">
+  <div class="story">
+    <div class="txt" data-r>
+      <h2 class="t2" data-r>הסיפור<b>שלנו</b></h2>
+      <p>כבר עשר שנים אנחנו מעצבים בפסגת זאב מגשי פירות, יין ושוקולד לשמחות, לחגים, לארגונים ולמוסדות.</p>
+      <p>כל מגש מעוצב ביד, בעין אומנותית ובתשומת לב לכל פרט, מפירות העונה ועד הברכה המצורפת.</p>
+      <span class="k">כשרות בד״ץ העדה החרדית</span>
+    </div>
+    <div class="pics" data-r>
+      <img class="a" src="assets/p16.jpg" alt="מגש פירות גדול בעיצוב ורדים" loading="lazy">
+      <img class="b" src="assets/combined.jpg" alt="מגש משולב עם כוסות מיץ" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="clients" aria-label="בין הלקוחות שלנו">
+  <div class="marquee"><img src="assets/client-clalit.png" alt="כללית"><img src="assets/client-sheerit-israel.png" alt="שארית ישראל"><img src="assets/client-ateret-shlomo.png" alt="עטרת שלמה"><img src="assets/client-hatzalah.png" alt="איחוד הצלה"><img src="assets/client-zaka.png" alt="זק״א"><img src="assets/client-leumit.png" alt="לאומית"><img src="assets/client-meuhedet.png" alt="מאוחדת"><img src="assets/client-jda.png" alt="הרשות לפיתוח ירושלים"><img src="assets/client-bnei-brak.png" alt="עיריית בני ברק"><img src="assets/client-israel-bar.png" alt="לשכת עורכי הדין"><img src="assets/client-kol-hai.png" alt="קול חי"><img src="assets/client-yated.png" alt="יתד נאמן"><img src="assets/client-clalit.png" alt="כללית"><img src="assets/client-sheerit-israel.png" alt="שארית ישראל"><img src="assets/client-ateret-shlomo.png" alt="עטרת שלמה"><img src="assets/client-hatzalah.png" alt="איחוד הצלה"><img src="assets/client-zaka.png" alt="זק״א"><img src="assets/client-leumit.png" alt="לאומית"><img src="assets/client-meuhedet.png" alt="מאוחדת"><img src="assets/client-jda.png" alt="הרשות לפיתוח ירושלים"><img src="assets/client-bnei-brak.png" alt="עיריית בני ברק"><img src="assets/client-israel-bar.png" alt="לשכת עורכי הדין"><img src="assets/client-kol-hai.png" alt="קול חי"><img src="assets/client-yated.png" alt="יתד נאמן"></div>
+  <div class="marquee rev"><img src="assets/client-clalit.png" alt="כללית"><img src="assets/client-sheerit-israel.png" alt="שארית ישראל"><img src="assets/client-ateret-shlomo.png" alt="עטרת שלמה"><img src="assets/client-hatzalah.png" alt="איחוד הצלה"><img src="assets/client-zaka.png" alt="זק״א"><img src="assets/client-leumit.png" alt="לאומית"><img src="assets/client-meuhedet.png" alt="מאוחדת"><img src="assets/client-jda.png" alt="הרשות לפיתוח ירושלים"><img src="assets/client-bnei-brak.png" alt="עיריית בני ברק"><img src="assets/client-israel-bar.png" alt="לשכת עורכי הדין"><img src="assets/client-kol-hai.png" alt="קול חי"><img src="assets/client-yated.png" alt="יתד נאמן"><img src="assets/client-clalit.png" alt="כללית"><img src="assets/client-sheerit-israel.png" alt="שארית ישראל"><img src="assets/client-ateret-shlomo.png" alt="עטרת שלמה"><img src="assets/client-hatzalah.png" alt="איחוד הצלה"><img src="assets/client-zaka.png" alt="זק״א"><img src="assets/client-leumit.png" alt="לאומית"><img src="assets/client-meuhedet.png" alt="מאוחדת"><img src="assets/client-jda.png" alt="הרשות לפיתוח ירושלים"><img src="assets/client-bnei-brak.png" alt="עיריית בני ברק"><img src="assets/client-israel-bar.png" alt="לשכת עורכי הדין"><img src="assets/client-kol-hai.png" alt="קול חי"><img src="assets/client-yated.png" alt="יתד נאמן"></div>
+</section>
+
+<section class="wrap section" aria-label="המלצות">
+  <div class="rev-row">
+    <div class="featured">
+      <h2 class="t2" data-r>הרגעים שלכם,<b>ההשראה שלנו</b></h2>
+      <p class="quote" id="quote" data-r>המגש היה צבעוני ומרשים, והוסיף בדיוק את השמחה שרצינו לשולחן.</p>
+      <div class="author" id="author">חני ל.</div>
+      <div class="ctrl">
+        <button class="circ" id="prev" aria-label="ההמלצה הקודמת"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <button class="circ" id="next" aria-label="ההמלצה הבאה"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="rev-pics" data-r>
+      <span class="o"></span>
+      <img class="a" src="assets/combined.jpg" alt="מגש משולב" loading="lazy">
+      <span class="r"></span>
+      <img class="c" src="assets/p12.jpg" alt="" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" id="faq">
+  <div class="faq-inner">
+    <h2 class="t2" data-r>שאלות<b>נפוצות</b></h2>
+    <div class="acc" data-r><div class="qa open"><button aria-expanded="true"><span class="q">איך מזמינים?</span><span class="sg" aria-hidden="true">–</span></button><p class="a">בוחרים מוצר ופונים אלינו בוואטסאפ או בטלפון 058-7688988. יחד נסגור את הפרטים, התוספות והמשלוח.</p></div><div class="qa"><button aria-expanded="false"><span class="q">לאן מגיעים המשלוחים וכמה זה עולה?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים: אזורי משלוח ועלויות]</p></div><div class="qa"><button aria-expanded="false"><span class="q">כמה זמן מראש צריך להזמין?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים: זמן הזמנה מראש]</p></div><div class="qa"><button aria-expanded="false"><span class="q">אפשר לשלב מתנה אישית?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים]</p></div><div class="qa"><button aria-expanded="false"><span class="q">אפשר לצרף ברכה מודפסת?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים]</p></div><div class="qa"><button aria-expanded="false"><span class="q">מה הכשרות של המוצרים?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">כל המוצרים בכשרות בד״ץ העדה החרדית.</p></div></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <svg class="bgmark" viewBox="0 0 44 44" fill="none" aria-hidden="true"><g transform="translate(22 22)" stroke="#C9A366" stroke-width="0.35"><rect x="-13" y="-13" width="26" height="26"/><rect x="-13" y="-13" width="26" height="26" transform="rotate(30)"/><rect x="-13" y="-13" width="26" height="26" transform="rotate(60)"/><circle r="9"/></g></svg>
+  <div class="wrap c-row">
+    <div class="cinfo" data-r>
+      <h2 class="big">הגיע הזמן<span>לשמח מישהו</span></h2>
+      <div class="nums">
+        <div><small>להזמנות</small><a href="tel:0587688988">058-7688988</a></div>
+        <div><small>קו נוסף</small><a href="tel:0527661434">052-7661434</a></div>
+      </div>
+      <a class="mail" href="mailto:beserinfo@gmail.com">beserinfo@gmail.com</a>
+      <div class="meta">משלוחים לכל הארץ · פסגת זאב, ירושלים · א׳–ה׳ 09:00–22:00</div>
+    </div>
+    <form class="form" id="form" novalidate data-r>
+      <h3>נשמח לשמוע על האירוע שלכם</h3>
+      <label class="sr" for="f1" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">שם מלא</label>
+      <input class="field" id="f1" name="name" placeholder="שם מלא" autocomplete="name" required>
+      <label for="f2" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">טלפון</label>
+      <input class="field" id="f2" name="phone" type="tel" placeholder="טלפון" autocomplete="tel" required>
+      <label for="f3" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">בחר אירוע</label>
+      <select class="field" id="f3" name="event"><option value="" selected disabled>בחר אירוע</option><option>חגים ומועדים</option><option>בר מצווה</option><option>חתונה</option><option>ברית</option><option>פורים</option><option>ליולדת</option><option>לשבת</option><option>ישיבת צוות</option><option>הוקרה ותודה</option><option>אחר</option></select>
+      <label for="f4" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">כמה מילים שחשוב שנדע</label>
+      <input class="field" id="f4" name="notes" placeholder="כמה מילים שחשוב שנדע">
+      <button class="submit" type="submit"><span>שליחה</span><span aria-hidden="true">←</span></button>
+      <div class="sent" id="sent" role="status">תודה! נחזור אליכם בהקדם.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img class="logo" src="assets/logo.png" alt="Beser עיצובי בוטיק">
+  <nav class="fnav" aria-label="ניווט תחתון"><a href="#collection">המגשים</a><a href="#occasions">אירועים</a><a href="#story">הסיפור שלנו</a><a href="#faq">שאלות נפוצות</a><a href="#contact">צרו קשר</a><a href="#">הצהרת נגישות</a></nav>
+  <div class="wrap fbot"><span>כשרות בד״ץ העדה החרדית</span><span>© 2026 בסר עיצובי בוטיק</span><span>פסגת זאב, ירושלים · 058-7688988</span></div>
+</footer>
+
+<script>
+(function(){
+  // occasion tabs
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-selected',x===t?'true':'false')});
+    var n=t.getAttribute('data-name');var pre=(n==='ליולדת'||n==='לשבת')?n:'ל'+n;
+    var f=document.querySelector('.feature');f.classList.add('swap');
+    setTimeout(function(){document.getElementById('occTitle').textContent=pre;document.getElementById('occBtn').textContent='להזמנת מגש '+pre;f.classList.remove('swap')},220);
+  })});
+  // faq
+  [].slice.call(document.querySelectorAll('.qa button')).forEach(function(b){b.addEventListener('click',function(){
+    var qa=b.parentNode,open=!qa.classList.contains('open');
+    [].slice.call(document.querySelectorAll('.qa')).forEach(function(x){x.classList.remove('open');x.querySelector('.sg').textContent='+';x.querySelector('button').setAttribute('aria-expanded','false')});
+    if(open){qa.classList.add('open');b.querySelector('.sg').textContent='–';b.setAttribute('aria-expanded','true')}
+  })});
+  // reviews slider
+  var R=[['המגש היה צבעוני ומרשים, והוסיף בדיוק את השמחה שרצינו לשולחן.','חני ל.'],['הפירות היו טריים להפליא, והמשלוח הגיע בדיוק בזמן. שירות אדיב מההתחלה ועד הסוף.','אלי ק.'],['שלחתי מגש כמתנה – והתגובות לא הפסיקו להגיע. הרבה יותר ממתנה, ממש חוויה.','רבקה ש.']];
+  var i=0,q=document.getElementById('quote'),a=document.getElementById('author');
+  function show(k){i=(k+R.length)%R.length;q.style.opacity=a.style.opacity=0;setTimeout(function(){q.textContent=R[i][0];a.textContent=R[i][1];q.style.opacity=a.style.opacity=1},200)}
+  document.getElementById('next').addEventListener('click',function(){show(i+1)});
+  document.getElementById('prev').addEventListener('click',function(){show(i-1)});
+  // mobile menu
+  var mb=document.getElementById('menuBtn');
+  function closeMenu(){document.body.classList.remove('menu-open');mb.setAttribute('aria-expanded','false')}
+  mb.addEventListener('click',function(){var o=document.body.classList.toggle('menu-open');mb.setAttribute('aria-expanded',o?'true':'false')});
+  [].slice.call(document.querySelectorAll('.drawer a')).forEach(function(a){a.addEventListener('click',closeMenu)});
+  addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu()});
+  // scroll reveal with stagger
+  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=[].slice.call(document.querySelectorAll('[data-r]'));
+  els.forEach(function(el){var p=el.parentNode,sib=[].slice.call(p.children).filter(function(c){return c.hasAttribute('data-r')});var k=sib.indexOf(el);if(sib.length>1&&k>0)el.style.setProperty('--d',(Math.min(k,8)*0.09)+'s')});
+  if(rm||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')})}
+  else{var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.12});els.forEach(function(e){io.observe(e)})}
+  els.forEach(function(e){e.addEventListener('transitionend',function h(ev){if(ev.target!==e||ev.propertyName!=='transform')return;e.removeEventListener('transitionend',h);setTimeout(function(){e.removeAttribute('data-r');e.style.removeProperty('--d')},50)})});
+  // header shadow + gentle hero parallax
+  var hi=document.querySelector('.hero>img'),tick=false;
+  addEventListener('scroll',function(){if(tick)return;tick=true;requestAnimationFrame(function(){var y=scrollY;document.body.classList.toggle('scrolled',y>10);if(!rm&&hi&&y<900){hi.style.translate='0 '+(y*0.12)+'px'}tick=false})},{passive:true});
+  // form
+  var sel=document.getElementById('f3');sel.addEventListener('change',function(){sel.classList.add('chosen')});
+  document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();
+    var f=e.target,ok=f.name.value.trim()&&f.phone.value.trim();
+    if(!ok){(f.name.value.trim()?f.phone:f.name).focus();return}
+    document.getElementById('sent').style.display='block';f.reset();sel.classList.remove('chosen')});
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
