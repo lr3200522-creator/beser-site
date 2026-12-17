@@ -22,10 +22,10 @@ img{display:block}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer}
 .wrap{width:1200px;max-width:calc(100% - 40px);margin-inline:auto}
-.w-hero,.w-cats,.w-col{width:calc(100% - 2 * clamp(20px,4vw,77px));max-width:1766px;margin-inline:auto}
+.w-hero,.w-cats,.w-col{width:calc(100% - 2 * clamp(20px,4vw,77px));max-width:1440px;margin-inline:auto}
 
 .section{padding-top:140px}
-.t2{margin:0;font-weight:300;font-size:clamp(40px,4.2vw,60px);line-height:.98;color:var(--ivory)}
+.t2{margin:0;font-weight:300;font-size:clamp(38px,3.9vw,56px);line-height:.98;color:var(--ivory)}
 .t2 b{display:block;font-weight:700;color:var(--gold)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;font-weight:500;font-size:16px;line-height:1.5;white-space:nowrap;transition:background .25s,color .25s,border-color .25s,transform .25s}
 .btn-gold{background:var(--gold);color:var(--bg)}
@@ -47,16 +47,16 @@ button{font:inherit;color:inherit;cursor:pointer}
 .logo{width:120px;height:56px;object-fit:contain}
 
 /* hero */
-.hero{position:relative;height:clamp(600px,50vw,720px);overflow:hidden;background:var(--bg);border:1px solid var(--line);border-radius:44px}
+.hero{position:relative;height:clamp(580px,46vw,680px);overflow:hidden;background:var(--bg);border:1px solid var(--line);border-radius:44px}
 .slides{position:absolute;inset:0}
 .slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s var(--ease,ease)}
 .slide.on{opacity:1}
 .hero .ov1{position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,25,35,0) 0%,rgba(17,25,35,.08) 45%,rgba(17,25,35,.55) 68%,rgba(17,25,35,.82) 100%)}
 .hero .ov2{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(180deg,rgba(17,25,35,0),rgba(17,25,35,.55))}
-.hero-copy{position:absolute;right:clamp(40px,7.3vw,141px);bottom:88px;display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.hero-copy{position:absolute;right:clamp(40px,6vw,104px);bottom:88px;display:flex;flex-direction:column;align-items:flex-start;gap:24px}
 .eyebrow{display:flex;align-items:center;gap:14px;color:var(--gold);font-weight:500;font-size:15px;line-height:1.5}
 .eyebrow i{width:40px;height:1px;background:var(--gold)}
-.h1{margin:0;font-weight:300;font-size:clamp(52px,6.7vw,96px);line-height:.98;color:var(--white);white-space:nowrap}
+.h1{margin:0;font-weight:300;font-size:clamp(50px,6vw,86px);line-height:.98;color:var(--white);white-space:nowrap}
 .h1 b{display:block;font-weight:700;color:var(--gold)}
 .ctas{display:flex;gap:14px}
 .ctas .btn{height:54px}
@@ -187,11 +187,14 @@ button{font:inherit;color:inherit;cursor:pointer}
 .qa button{width:100%;display:flex;align-items:center;justify-content:space-between;padding:24px 0;background:none;border:0;text-align:right}
 .qa .q{font-weight:500;font-size:20px;line-height:1.4;color:var(--ivory)}
 .qa .sg{font-weight:300;font-size:22px;color:var(--gold);width:16px;text-align:center}
-.qa .a{display:none;margin:0;padding-bottom:24px;width:620px;max-width:100%;font-weight:300;font-size:18px;line-height:1.5;color:var(--mist)}
-.qa.open .a{display:block}
+.qa .aw{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease,ease)}
+.qa.open .aw{grid-template-rows:1fr}
+.qa .aw>div{overflow:hidden}
+.qa .a{margin:0;padding-bottom:24px;width:620px;max-width:100%;font-weight:300;font-size:18px;line-height:1.5;color:var(--mist);opacity:0;transform:translateY(-6px);transition:opacity .35s,transform .45s var(--ease,ease)}
+.qa.open .a{opacity:1;transform:none}
 
 /* contact */
-.contact{position:relative;margin-top:0;background:var(--deep);border-top:1px solid var(--surface);padding:170px 0;overflow:hidden}
+.contact{position:relative;margin-top:140px;background:var(--deep);border-top:1px solid var(--surface);padding:170px 0;overflow:hidden}
 .contact .bgmark{position:absolute;left:-1498px;top:-796px;width:2281px;height:2281px;opacity:.07;pointer-events:none}
 .c-row{position:relative;display:flex;align-items:flex-start;justify-content:space-between}
 .cinfo{width:520px;display:flex;flex-direction:column;align-items:flex-start;gap:28px}
@@ -256,7 +259,6 @@ footer{background:var(--deep);border-top:1px solid var(--line);padding-top:56px;
 .contact .bgmark{animation:spin 160s linear infinite}
 .rev-pics .a,.rev-pics .c{transition:transform 1.2s var(--ease)}
 .rev-row:hover .rev-pics .c{transform:rotate(-10deg)}
-.qa .a{animation:up .5s var(--ease)}
 .vc{transition:transform .5s var(--ease)}.vc.in:hover{transform:translateY(-8px)}
 header.header{transition:box-shadow .3s}
 .scrolled header.header{box-shadow:0 10px 30px rgba(0,0,0,.35)}
@@ -284,6 +286,40 @@ header.header{transition:box-shadow .3s}
 .pm .wa{margin:24px;display:flex;align-items:center;justify-content:center;gap:10px;height:60px;border:1.5px solid #1f8a4c;border-radius:999px;color:#1f8a4c;font-size:18px;font-weight:500;transition:background .25s,color .25s}
 .pm .wa:hover{background:#1f8a4c;color:#fff}
 @media (max-width:900px){.pm h3{font-size:24px}}
+
+
+/* ---- life ---- */
+.progress{position:fixed;top:0;right:0;left:0;height:2px;z-index:80;transform-origin:right;transform:scaleX(0);background:linear-gradient(270deg,var(--gold),var(--gold-soft))}
+.dots button{position:relative}
+.dots button[aria-current="true"]::after{content:"";position:absolute;width:26px;height:8px;border-radius:999px;background:var(--gold-soft);transform-origin:right;animation:fill 5s linear both;opacity:.9}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.slide.on~.slide{}
+.hero-copy.swap>*{animation:up .8s var(--ease) both}
+.hero-copy.swap>:nth-child(2){animation-delay:.08s}.hero-copy.swap>:nth-child(3){animation-delay:.16s}
+.eyebrow i{transform-origin:right;animation:grow 1.2s var(--ease) .3s both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.cat .ring{animation:orbit 26s linear infinite}
+.cat .ring::after{content:"";position:absolute;top:50%;left:-5px;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px rgba(201,163,102,.8)}
+.cat:hover .ring{animation-duration:6s}
+@keyframes orbit{to{rotate:360deg}}
+.btn-gold{position:relative;overflow:hidden}
+.btn-gold::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(120%);transition:transform .8s var(--ease)}
+.btn-gold:hover::after{transform:translateX(-120%)}
+.card{transform-style:preserve-3d;will-change:transform}
+.card .photo::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.22) 50%,transparent 65%);transform:translateX(-120%);transition:transform 1s var(--ease)}
+.card:hover .photo::before{transform:translateX(120%)}
+.vc.in{animation:bob 6s ease-in-out infinite}
+.vc.in:nth-child(2){animation-delay:-1.5s}.vc.in:nth-child(3){animation-delay:-3s}.vc.in:nth-child(4){animation-delay:-4.5s}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.tab[aria-selected="true"] svg{animation:pop .6s var(--ease)}
+@keyframes pop{0%{transform:scale(.7)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+.marquee:hover{animation-play-state:paused}
+[data-speed]{will-change:translate}
+.t2 b{background:linear-gradient(90deg,var(--gold),var(--gold-soft),var(--gold));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 6s ease-in-out infinite}
+@keyframes sheen{0%,100%{background-position:0 0}50%{background-position:100% 0}}
+.field{transition:border-color .25s,box-shadow .25s}
+.field:focus{box-shadow:0 0 0 4px rgba(201,163,102,.15)}
+@media (prefers-reduced-motion: reduce){.progress{display:none}.t2 b{color:var(--gold);background:none}}
 
 /* menu button (mobile) */
 .menu-btn{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:none;align-items:center;justify-content:center;color:var(--ivory)}
@@ -381,7 +417,7 @@ header.header{transition:box-shadow .3s}
   .quote{font-size:clamp(24px,6.6vw,30px)}
   .rev-pics{width:min(340px,86%)}
   .marquee{gap:40px}
-  .contact{padding:88px 0}
+  .contact{padding:88px 0;margin-top:88px}
   .contact .bgmark{width:1100px;height:1100px;left:-760px;top:-360px}
   .cinfo .big{font-size:clamp(48px,14vw,64px)}.cinfo .big span{font-size:clamp(36px,10.5vw,48px)}
   .nums{flex-wrap:wrap;gap:16px 36px}.nums a{font-size:24px}
@@ -393,6 +429,7 @@ header.header{transition:box-shadow .3s}
 </style>
 </head>
 <body>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="wrap header">
   <nav class="side nav" aria-label="ניווט ראשי">
@@ -480,8 +517,8 @@ header.header{transition:box-shadow .3s}
       <span class="k">כשרות בד״ץ העדה החרדית</span>
     </div>
     <div class="pics" data-r>
-      <img class="a" src="assets/p16.jpg" alt="מגש פירות גדול בעיצוב ורדים" loading="lazy">
-      <img class="b" src="assets/combined.jpg" alt="מגש משולב עם כוסות מיץ" loading="lazy">
+      <img class="a" data-speed="-0.06" src="assets/p16.jpg" alt="מגש פירות גדול בעיצוב ורדים" loading="lazy">
+      <img class="b" data-speed="0.07" src="assets/combined.jpg" alt="מגש משולב עם כוסות מיץ" loading="lazy">
     </div>
   </div>
 </section>
@@ -506,7 +543,7 @@ header.header{transition:box-shadow .3s}
       <span class="o"></span>
       <img class="a" src="assets/combined.jpg" alt="מגש משולב" loading="lazy">
       <span class="r"></span>
-      <img class="c" src="assets/p12.jpg" alt="" loading="lazy">
+      <img class="c" data-speed="0.08" src="assets/p12.jpg" alt="" loading="lazy">
     </div>
   </div>
 </section>
@@ -514,7 +551,7 @@ header.header{transition:box-shadow .3s}
 <section class="wrap section" id="faq">
   <div class="faq-inner">
     <h2 class="t2" data-r>שאלות<b>נפוצות</b></h2>
-    <div class="acc" data-r><div class="qa open"><button aria-expanded="true"><span class="q">איך מזמינים?</span><span class="sg" aria-hidden="true">–</span></button><p class="a">בוחרים מוצר ופונים אלינו בוואטסאפ או בטלפון 058-7688988. יחד נסגור את הפרטים, התוספות והמשלוח.</p></div><div class="qa"><button aria-expanded="false"><span class="q">לאן מגיעים המשלוחים וכמה זה עולה?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים: אזורי משלוח ועלויות]</p></div><div class="qa"><button aria-expanded="false"><span class="q">כמה זמן מראש צריך להזמין?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים: זמן הזמנה מראש]</p></div><div class="qa"><button aria-expanded="false"><span class="q">אפשר לשלב מתנה אישית?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים]</p></div><div class="qa"><button aria-expanded="false"><span class="q">אפשר לצרף ברכה מודפסת?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים]</p></div><div class="qa"><button aria-expanded="false"><span class="q">מה הכשרות של המוצרים?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">כל המוצרים בכשרות בד״ץ העדה החרדית.</p></div></div>
+    <div class="acc" data-r><div class="qa open"><button aria-expanded="true"><span class="q">איך מזמינים?</span><span class="sg" aria-hidden="true">–</span></button><div class="aw"><div><p class="a">בוחרים מוצר ופונים אלינו בוואטסאפ או בטלפון 058-7688988. יחד נסגור את הפרטים, התוספות והמשלוח.</p></div></div></div><div class="qa"><button aria-expanded="false"><span class="q">לאן מגיעים המשלוחים וכמה זה עולה?</span><span class="sg" aria-hidden="true">+</span></button><div class="aw"><div><p class="a">[להשלים: אזורי משלוח ועלויות]</p></div></div></div><div class="qa"><button aria-expanded="false"><span class="q">כמה זמן מראש צריך להזמין?</span><span class="sg" aria-hidden="true">+</span></button><div class="aw"><div><p class="a">[להשלים: זמן הזמנה מראש]</p></div></div></div><div class="qa"><button aria-expanded="false"><span class="q">אפשר לשלב מתנה אישית?</span><span class="sg" aria-hidden="true">+</span></button><div class="aw"><div><p class="a">[להשלים]</p></div></div></div><div class="qa"><button aria-expanded="false"><span class="q">אפשר לצרף ברכה מודפסת?</span><span class="sg" aria-hidden="true">+</span></button><div class="aw"><div><p class="a">[להשלים]</p></div></div></div><div class="qa"><button aria-expanded="false"><span class="q">מה הכשרות של המוצרים?</span><span class="sg" aria-hidden="true">+</span></button><div class="aw"><div><p class="a">כל המוצרים בכשרות בד״ץ העדה החרדית.</p></div></div></div></div>
   </div>
 </section>
 
@@ -628,6 +665,20 @@ header.header{transition:box-shadow .3s}
   var grid=document.getElementById('grid'),mb2=document.getElementById('moreBtn');
   mb2.addEventListener('click',function(){var all=grid.classList.toggle('all');mb2.setAttribute('aria-expanded',all?'true':'false');mb2.textContent=all?'הצג פחות':'לצפייה בעוד מוצרים';
     if(!all){grid.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'})}});
+  // ---- life ----
+  var prog=document.getElementById('progress'),sp=[].slice.call(document.querySelectorAll('[data-speed]')),hc=document.querySelector('.hero-copy');
+  function onScroll(){var h=document.documentElement,max=h.scrollHeight-h.clientHeight;prog.style.transform='scaleX('+(max>0?scrollY/max:0)+')';
+    if(!rm)sp.forEach(function(el){var r=el.getBoundingClientRect(),c=Math.max(-innerHeight,Math.min(innerHeight,r.top+r.height/2-innerHeight/2));el.style.translate='0 '+(c*+el.getAttribute('data-speed')).toFixed(1)+'px'})}
+  addEventListener('scroll',function(){requestAnimationFrame(onScroll)},{passive:true});onScroll();
+  // hero copy re-enters on each slide
+  var _go=go;go=function(n){_go(n);if(!rm){hc.classList.remove('swap');void hc.offsetWidth;hc.classList.add('swap')}};
+  // card tilt
+  if(!rm&&matchMedia('(hover:hover)').matches){[].slice.call(document.querySelectorAll('.card')).forEach(function(c){
+    c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(900px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg) translateY(-6px)'});
+    c.addEventListener('pointerleave',function(){c.style.transform=''})})}
+  // reviews auto-advance
+  var rt=setInterval(function(){if(!document.hidden)show(i+1)},8000);
+  ['next','prev'].forEach(function(id){document.getElementById(id).addEventListener('click',function(){clearInterval(rt);rt=setInterval(function(){if(!document.hidden)show(i+1)},8000)})});
   // form
   var sel=document.getElementById('f3');sel.addEventListener('change',function(){sel.classList.add('chosen')});
   document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();
