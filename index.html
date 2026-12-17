@@ -22,12 +22,8 @@ img{display:block}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer}
 .wrap{width:1200px;max-width:calc(100% - 40px);margin-inline:auto}
-.w-hero{width:calc(100% - 2 * clamp(20px,4vw,77px));margin-inline:auto}
-.w-cats{width:calc(100% - 2 * clamp(20px,4.6vw,88px));max-width:1744px;margin-inline:auto}
-.w-col{width:calc(100% - 2 * clamp(20px,6vw,115px));max-width:1690px;margin-inline:auto}
-.w-story{width:calc(100% - 40px);max-width:1484px;margin-inline:auto}
-.w-rev{width:calc(100% - 40px);max-width:1490px;margin-inline:auto}
-.w-faq{width:calc(100% - 40px);max-width:770px;margin-inline:auto}
+.w-hero,.w-cats,.w-col{width:calc(100% - 2 * clamp(20px,4vw,77px));max-width:1766px;margin-inline:auto}
+
 .section{padding-top:140px}
 .t2{margin:0;font-weight:300;font-size:clamp(40px,4.2vw,60px);line-height:.98;color:var(--ivory)}
 .t2 b{display:block;font-weight:700;color:var(--gold)}
@@ -51,13 +47,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 .logo{width:120px;height:56px;object-fit:contain}
 
 /* hero */
-.hero{position:relative;height:clamp(640px,62vw,860px);overflow:hidden;background:var(--bg);border:1px solid var(--line);border-radius:44px}
+.hero{position:relative;height:clamp(600px,50vw,720px);overflow:hidden;background:var(--bg);border:1px solid var(--line);border-radius:44px}
 .slides{position:absolute;inset:0}
 .slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s var(--ease,ease)}
 .slide.on{opacity:1}
 .hero .ov1{position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,25,35,0) 0%,rgba(17,25,35,.08) 45%,rgba(17,25,35,.55) 68%,rgba(17,25,35,.82) 100%)}
 .hero .ov2{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(180deg,rgba(17,25,35,0),rgba(17,25,35,.55))}
-.hero-copy{position:absolute;right:clamp(40px,7vw,133px);bottom:88px;display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.hero-copy{position:absolute;right:clamp(40px,7.3vw,141px);bottom:88px;display:flex;flex-direction:column;align-items:flex-start;gap:24px}
 .eyebrow{display:flex;align-items:center;gap:14px;color:var(--gold);font-weight:500;font-size:15px;line-height:1.5}
 .eyebrow i{width:40px;height:1px;background:var(--gold)}
 .h1{margin:0;font-weight:300;font-size:clamp(52px,6.7vw,96px);line-height:.98;color:var(--white);white-space:nowrap}
@@ -82,12 +78,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .cats{padding-top:clamp(180px,12vw,230px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .cat{position:relative;container-type:inline-size;aspect-ratio:381/220;border-radius:clamp(28px,2.6vw,49px);background:var(--surface);border:1px solid var(--line);color:var(--ivory);transition:transform .35s}
 .cat:hover{transform:translateY(-6px)}
-.cat .ring{position:absolute;left:6.8cqw;top:-25.2cqw;width:56.2cqw;height:56.2cqw;border:1px solid var(--gold);border-radius:50%}
-.cat .ph{position:absolute;left:7.6cqw;top:-24.4cqw;width:54.6cqw;height:54.6cqw;border-radius:50%;border:6px solid var(--bg);object-fit:cover}
-.cat .lbl{position:absolute;right:9.45cqw;bottom:9.45cqw;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.cat .ring{position:absolute;left:7.1cqw;top:-25cqw;width:56.2cqw;height:56.2cqw;border:1px solid var(--gold);border-radius:50%}
+.cat .ph{position:absolute;left:9.4cqw;top:-22.6cqw;width:51.4cqw;height:51.4cqw;border-radius:50%;border:6px solid var(--bg);object-fit:cover}
+.cat .lbl{position:absolute;right:9.6cqw;bottom:9.6cqw;display:flex;flex-direction:column;align-items:flex-start;gap:2.1cqw}
 .cat .lbl small{font-family:'Josefin Sans',sans-serif;font-size:12px;letter-spacing:4px;color:var(--gold);direction:ltr}
 .cat .lbl strong{font-weight:700;font-size:clamp(22px,7.9cqw,40px);line-height:1.2}
-.cat .circ{position:absolute;left:9.2cqw;bottom:9.45cqw;width:clamp(44px,13.1cqw,64px);height:clamp(44px,13.1cqw,64px)}
+.cat .circ{position:absolute;left:9.4cqw;bottom:9.6cqw;width:clamp(44px,13.05cqw,68px);height:clamp(44px,13.05cqw,68px)}
 .cat.gold{background:var(--gold);border-color:var(--gold);color:var(--bg)}
 .cat.gold .lbl small{color:#4b3025}
 .cat.gold .circ{border-color:var(--bg);color:var(--bg)}
@@ -186,6 +182,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 /* faq */
 .faq-inner{display:flex;flex-direction:column;gap:56px}
+.faq-inner .acc{width:min(710px,100%)}
 .qa{border-bottom:1px solid var(--line)}
 .qa button{width:100%;display:flex;align-items:center;justify-content:space-between;padding:24px 0;background:none;border:0;text-align:right}
 .qa .q{font-weight:500;font-size:20px;line-height:1.4;color:var(--ivory)}
@@ -195,7 +192,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 /* contact */
 .contact{position:relative;margin-top:0;background:var(--deep);border-top:1px solid var(--surface);padding:170px 0;overflow:hidden}
-.contact .bgmark{position:absolute;left:-260px;top:-201px;width:1100px;height:1100px;opacity:.07;pointer-events:none}
+.contact .bgmark{position:absolute;left:-1498px;top:-796px;width:2281px;height:2281px;opacity:.07;pointer-events:none}
 .c-row{position:relative;display:flex;align-items:flex-start;justify-content:space-between}
 .cinfo{width:520px;display:flex;flex-direction:column;align-items:flex-start;gap:28px}
 .cinfo .big{margin:0;font-weight:800;font-size:84px;line-height:.95;color:var(--white)}
@@ -229,10 +226,8 @@ footer{background:var(--deep);border-top:1px solid var(--line);padding-top:56px;
 /* ---------- motion ---------- */
 :root{--ease:cubic-bezier(.2,.7,.2,1)}
 @keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(201,163,102,.45)}60%{box-shadow:0 0 0 12px rgba(201,163,102,0)}}
-.slide.on{animation:zoom 7s var(--ease) both}
 .slides{will-change:translate}
 .hero-copy>*{animation:up .9s var(--ease) both}
 .hero-copy>:nth-child(1){animation-delay:.25s}.hero-copy>:nth-child(2){animation-delay:.4s}.hero-copy>:nth-child(3){animation-delay:.6s}
@@ -331,7 +326,7 @@ header.header{transition:box-shadow .3s}
   .cinfo,.form{width:100%;max-width:640px}
   .form{align-self:center}
   .contact{padding:120px 0}
-  .contact .bgmark{width:800px;height:800px;left:-300px}
+  .contact .bgmark{width:1600px;height:1600px;left:-1100px;top:-560px}
 }
 /* phone & small tablet */
 @media (max-width:900px){
@@ -387,7 +382,7 @@ header.header{transition:box-shadow .3s}
   .rev-pics{width:min(340px,86%)}
   .marquee{gap:40px}
   .contact{padding:88px 0}
-  .contact .bgmark{width:600px;height:600px;left:-260px;top:-120px}
+  .contact .bgmark{width:1100px;height:1100px;left:-760px;top:-360px}
   .cinfo .big{font-size:clamp(48px,14vw,64px)}.cinfo .big span{font-size:clamp(36px,10.5vw,48px)}
   .nums{flex-wrap:wrap;gap:16px 36px}.nums a{font-size:24px}
   .meta{font-size:14px}
@@ -475,19 +470,8 @@ header.header{transition:box-shadow .3s}
   </div>
 </section>
 
-<section class="wrap section" aria-label="האומנות">
-  <div class="panel" data-r>
-    <img src="assets/brand.jpg" alt="">
-    <div class="ov"></div>
-    <div class="row">
-      <img class="pp" src="assets/hero.jpg" alt="מגש פירות על מעמד קומות" loading="lazy">
-      <div class="mark" data-r><span class="w">בסר</span><i></i><span class="s">עיצובי בוטיק</span></div>
-      <div class="craft"><div class="h">האומנות<i></i></div><p>כל מגש מעוצב ביד, בקו נקי ומדויק. פירות העונה, יין, פרלינים ופיצוחים, בהרכב שמתאים בדיוק לרגע שחוגגים.</p></div>
-    </div>
-  </div>
-</section>
 
-<section class="w-story section" id="story">
+<section class="wrap section" id="story">
   <div class="story">
     <div class="txt" data-r>
       <h2 class="t2" data-r>הסיפור<b>שלנו</b></h2>
@@ -507,7 +491,7 @@ header.header{transition:box-shadow .3s}
   <div class="marquee rev"><img src="assets/client-clalit.png" alt="כללית"><img src="assets/client-sheerit-israel.png" alt="שארית ישראל"><img src="assets/client-ateret-shlomo.png" alt="עטרת שלמה"><img src="assets/client-hatzalah.png" alt="איחוד הצלה"><img src="assets/client-zaka.png" alt="זק״א"><img src="assets/client-leumit.png" alt="לאומית"><img src="assets/client-meuhedet.png" alt="מאוחדת"><img src="assets/client-jda.png" alt="הרשות לפיתוח ירושלים"><img src="assets/client-bnei-brak.png" alt="עיריית בני ברק"><img src="assets/client-israel-bar.png" alt="לשכת עורכי הדין"><img src="assets/client-kol-hai.png" alt="קול חי"><img src="assets/client-yated.png" alt="יתד נאמן"><img src="assets/client-clalit.png" alt="כללית"><img src="assets/client-sheerit-israel.png" alt="שארית ישראל"><img src="assets/client-ateret-shlomo.png" alt="עטרת שלמה"><img src="assets/client-hatzalah.png" alt="איחוד הצלה"><img src="assets/client-zaka.png" alt="זק״א"><img src="assets/client-leumit.png" alt="לאומית"><img src="assets/client-meuhedet.png" alt="מאוחדת"><img src="assets/client-jda.png" alt="הרשות לפיתוח ירושלים"><img src="assets/client-bnei-brak.png" alt="עיריית בני ברק"><img src="assets/client-israel-bar.png" alt="לשכת עורכי הדין"><img src="assets/client-kol-hai.png" alt="קול חי"><img src="assets/client-yated.png" alt="יתד נאמן"></div>
 </section>
 
-<section class="w-rev section" aria-label="המלצות">
+<section class="wrap section" aria-label="המלצות">
   <div class="rev-row">
     <div class="featured">
       <h2 class="t2" data-r>הרגעים שלכם,<b>ההשראה שלנו</b></h2>
@@ -527,7 +511,7 @@ header.header{transition:box-shadow .3s}
   </div>
 </section>
 
-<section class="w-faq section" id="faq">
+<section class="wrap section" id="faq">
   <div class="faq-inner">
     <h2 class="t2" data-r>שאלות<b>נפוצות</b></h2>
     <div class="acc" data-r><div class="qa open"><button aria-expanded="true"><span class="q">איך מזמינים?</span><span class="sg" aria-hidden="true">–</span></button><p class="a">בוחרים מוצר ופונים אלינו בוואטסאפ או בטלפון 058-7688988. יחד נסגור את הפרטים, התוספות והמשלוח.</p></div><div class="qa"><button aria-expanded="false"><span class="q">לאן מגיעים המשלוחים וכמה זה עולה?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים: אזורי משלוח ועלויות]</p></div><div class="qa"><button aria-expanded="false"><span class="q">כמה זמן מראש צריך להזמין?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים: זמן הזמנה מראש]</p></div><div class="qa"><button aria-expanded="false"><span class="q">אפשר לשלב מתנה אישית?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים]</p></div><div class="qa"><button aria-expanded="false"><span class="q">אפשר לצרף ברכה מודפסת?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים]</p></div><div class="qa"><button aria-expanded="false"><span class="q">מה הכשרות של המוצרים?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">כל המוצרים בכשרות בד״ץ העדה החרדית.</p></div></div>
@@ -622,11 +606,10 @@ header.header{transition:box-shadow .3s}
   // hero slider
   var sl=[].slice.call(document.querySelectorAll('.slide')),db=[].slice.call(document.querySelectorAll('.dots button')),cur=0,timer=null,hero=document.querySelector('.hero');
   function go(n){cur=(n+sl.length)%sl.length;sl.forEach(function(x,k){x.classList.toggle('on',k===cur)});db.forEach(function(d,k){d.setAttribute('aria-current',k===cur?'true':'false')})}
-  function play(){stop();if(!rm)timer=setInterval(function(){go(cur+1)},5000)}
+  function play(){stop();timer=setInterval(function(){go(cur+1)},5000)}
   function stop(){if(timer)clearInterval(timer);timer=null}
   db.forEach(function(d,k){d.addEventListener('click',function(){go(k);play()})});
-  hero.addEventListener('mouseenter',stop);hero.addEventListener('mouseleave',play);
-  document.addEventListener('visibilitychange',function(){document.hidden?stop():play()});
+    document.addEventListener('visibilitychange',function(){document.hidden?stop():play()});
   play();
   // product modal
   var P=[['מגש פירות גודל 12','250 ₪',['p12']],['מגש פירות גודל 14','350 ₪',['p14']],['מגש פירות גודל 16','450 ₪',['p16']],['מגש מדרגות','550–1200 ₪',['tiered']],['מגש משולב','800–1100 ₪',['combined']],['מגש מחולק אובלי','350 ₪',['oval']],['פירות ושוקולד','300–450 ₪',['choc']],['פירות ופיצוחים','450–550 ₪',['nuts']],['פירות ויין','לפי תקציב',['wine']]];
