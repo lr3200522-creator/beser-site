@@ -22,6 +22,12 @@ img{display:block}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer}
 .wrap{width:1200px;max-width:calc(100% - 40px);margin-inline:auto}
+.w-hero{width:calc(100% - 2 * clamp(20px,4vw,77px));margin-inline:auto}
+.w-cats{width:calc(100% - 2 * clamp(20px,4.6vw,88px));max-width:1744px;margin-inline:auto}
+.w-col{width:calc(100% - 2 * clamp(20px,6vw,115px));max-width:1690px;margin-inline:auto}
+.w-story{width:calc(100% - 40px);max-width:1484px;margin-inline:auto}
+.w-rev{width:calc(100% - 40px);max-width:1490px;margin-inline:auto}
+.w-faq{width:calc(100% - 40px);max-width:770px;margin-inline:auto}
 .section{padding-top:140px}
 .t2{margin:0;font-weight:300;font-size:clamp(40px,4.2vw,60px);line-height:.98;color:var(--ivory)}
 .t2 b{display:block;font-weight:700;color:var(--gold)}
@@ -45,13 +51,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 .logo{width:120px;height:56px;object-fit:contain}
 
 /* hero */
-.hero{position:relative;height:clamp(640px,62vw,860px);overflow:hidden;background:var(--bg)}
+.hero{position:relative;height:clamp(640px,62vw,860px);overflow:hidden;background:var(--bg);border:1px solid var(--line);border-radius:44px}
 .slides{position:absolute;inset:0}
 .slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s var(--ease,ease)}
 .slide.on{opacity:1}
 .hero .ov1{position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,25,35,0) 0%,rgba(17,25,35,.08) 45%,rgba(17,25,35,.55) 68%,rgba(17,25,35,.82) 100%)}
 .hero .ov2{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(180deg,rgba(17,25,35,0),rgba(17,25,35,.55))}
-.hero-copy{position:absolute;right:max(20px,calc((100% - 1200px) / 2));bottom:88px;display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.hero-copy{position:absolute;right:clamp(40px,7vw,133px);bottom:88px;display:flex;flex-direction:column;align-items:flex-start;gap:24px}
 .eyebrow{display:flex;align-items:center;gap:14px;color:var(--gold);font-weight:500;font-size:15px;line-height:1.5}
 .eyebrow i{width:40px;height:1px;background:var(--gold)}
 .h1{margin:0;font-weight:300;font-size:clamp(52px,6.7vw,96px);line-height:.98;color:var(--white);white-space:nowrap}
@@ -73,15 +79,15 @@ button{font:inherit;color:inherit;cursor:pointer}
 .floating .fp{background:var(--gold);color:var(--bg)}
 
 /* categories */
-.cats{padding-top:200px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.cat{position:relative;height:220px;border-radius:36px;background:var(--surface);border:1px solid var(--line);color:var(--ivory);transition:transform .35s}
+.cats{padding-top:clamp(180px,12vw,230px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.cat{position:relative;container-type:inline-size;aspect-ratio:381/220;border-radius:clamp(28px,2.6vw,49px);background:var(--surface);border:1px solid var(--line);color:var(--ivory);transition:transform .35s}
 .cat:hover{transform:translateY(-6px)}
-.cat .ring{position:absolute;left:26px;top:-96px;width:214px;height:214px;border:1px solid var(--gold);border-radius:50%}
-.cat .ph{position:absolute;left:29px;top:-93px;width:208px;height:208px;border-radius:50%;border:6px solid var(--bg);object-fit:cover}
-.cat .lbl{position:absolute;right:36px;bottom:36px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.cat .ring{position:absolute;left:6.8cqw;top:-25.2cqw;width:56.2cqw;height:56.2cqw;border:1px solid var(--gold);border-radius:50%}
+.cat .ph{position:absolute;left:7.6cqw;top:-24.4cqw;width:54.6cqw;height:54.6cqw;border-radius:50%;border:6px solid var(--bg);object-fit:cover}
+.cat .lbl{position:absolute;right:9.45cqw;bottom:9.45cqw;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
 .cat .lbl small{font-family:'Josefin Sans',sans-serif;font-size:12px;letter-spacing:4px;color:var(--gold);direction:ltr}
-.cat .lbl strong{font-weight:700;font-size:30px;line-height:1.2}
-.cat .circ{position:absolute;left:35px;top:133px}
+.cat .lbl strong{font-weight:700;font-size:clamp(22px,7.9cqw,40px);line-height:1.2}
+.cat .circ{position:absolute;left:9.2cqw;bottom:9.45cqw;width:clamp(44px,13.1cqw,64px);height:clamp(44px,13.1cqw,64px)}
 .cat.gold{background:var(--gold);border-color:var(--gold);color:var(--bg)}
 .cat.gold .lbl small{color:#4b3025}
 .cat.gold .circ{border-color:var(--bg);color:var(--bg)}
@@ -90,6 +96,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .col-inner{display:flex;flex-direction:column;align-items:center;gap:56px}
 .col-inner .t2{align-self:flex-start}
 .grid{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+@media (min-width:1500px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .card{display:flex;flex-direction:column;transition:transform .35s;width:100%;padding:0;border:0;background:none;text-align:inherit;font:inherit;color:inherit;cursor:pointer}
 .card:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:30px}
 .card:hover{transform:translateY(-6px)}
@@ -101,7 +108,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .card .name{font-weight:700;font-size:22px;line-height:1.3}
 .card .price{font-weight:500;font-size:16px;line-height:1.5;color:var(--gold);margin-top:6px}
 .more{height:50px;padding:0 28px;background:none;cursor:pointer}
-.grid:not(.all) .extra{display:none}
+.grid:not(.all) .card:nth-child(n+7){display:none}
+@media (min-width:1500px){.grid:not(.all) .card:nth-child(n+7){display:flex}.grid:not(.all) .card:nth-child(n+9){display:none}}
 
 /* occasions */
 .occ-inner{display:flex;flex-direction:column;gap:56px}
@@ -305,10 +313,8 @@ header.header{transition:box-shadow .3s}
 /* tablet */
 @media (max-width:1024px){
   .section,.values,.clients{padding-top:110px}
-  .hero-copy{right:max(32px,calc((100% - 1200px) / 2));bottom:72px}
-  .cats{gap:20px;padding-top:180px}
-  .cat .ph,.cat .ring{transform:scale(.82);transform-origin:left top}
-  .cat .lbl strong{font-size:24px}
+  .hero-copy{right:48px;bottom:72px}
+  .cats{gap:20px;padding-top:170px}
   .grid{gap:20px}
   .card .info{padding:18px 20px}.card .name{font-size:19px}
   .circles{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
@@ -343,7 +349,7 @@ header.header{transition:box-shadow .3s}
   .drawer a:last-child{border:0}
   header.header{position:sticky;top:0;z-index:50;background:rgba(17,25,35,.92);backdrop-filter:blur(8px);max-width:none;width:100%;padding-inline:16px}
   .section,.values,.clients{padding-top:88px}
-  .hero{height:auto;min-height:max(640px,82svh);display:flex;align-items:flex-end}
+  .hero{height:auto;min-height:max(640px,82svh);border-radius:28px;display:flex;align-items:flex-end}
   .slide{object-position:40% 50%}
   .hero .ov1{background:linear-gradient(180deg,rgba(17,25,35,0) 25%,rgba(17,25,35,.65) 55%,rgba(17,25,35,.95) 100%)}
   .hero .ov2{display:none}
@@ -355,8 +361,7 @@ header.header{transition:box-shadow .3s}
   .dots{bottom:26px}
   .hero-copy{padding-bottom:84px}
   .cats{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:120px 20px;padding-top:150px}
-  .cat .ph,.cat .ring{transform:none}
-  .cat .lbl strong{font-size:28px}
+
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .card .photo{border-radius:22px 22px 0 0}.card .photo::after{left:8px;right:8px;top:8px;border-radius:16px 16px 0 0}
   .card .info{padding:14px;border-radius:0 0 22px 22px}.card .info .circ{display:none}
@@ -408,7 +413,7 @@ header.header{transition:box-shadow .3s}
 <nav class="drawer" id="drawer" aria-label="תפריט נייד"><a href="#collection">המגשים</a><a href="#occasions">אירועים</a><a href="#story">הסיפור שלנו</a><a href="#faq">שאלות נפוצות</a><a href="#contact">צרו קשר</a><a href="tel:0587688988">058-7688988</a></nav>
 
 <main>
-<section class="hero-sec" aria-label="פתיח">
+<section class="hero-sec w-hero" aria-label="פתיח">
   <div class="hero">
     <div class="slides" id="slides">
       <img class="slide on" src="assets/hero.jpg" alt="מגש פירות על מעמד קומות עם יין ופרלינים" fetchpriority="high">
@@ -429,13 +434,13 @@ header.header{transition:box-shadow .3s}
   </div>
 </section>
 
-<section class="wrap cats" aria-label="קטגוריות">
+<section class="w-cats cats" aria-label="קטגוריות">
   <a data-r class="cat" href="#collection"><span class="ring"></span><img class="ph" src="assets/p12.jpg" alt=""><span class="lbl"><small>01 · FRUIT</small><strong>מגשי פירות</strong></span><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
   <a data-r class="cat" href="#collection"><span class="ring"></span><img class="ph" src="assets/wine.jpg" alt=""><span class="lbl"><small>02 · WINE</small><strong>פירות ויין</strong></span><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
   <a data-r class="cat gold" href="#collection"><span class="ring"></span><img class="ph" src="assets/choc.jpg" alt=""><span class="lbl"><small>03 · CHOCOLATE</small><strong>פירות ושוקולד</strong></span><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
 </section>
 
-<section class="wrap section" id="collection">
+<section class="w-col section" id="collection">
   <div class="col-inner">
     <h2 class="t2" data-r>מגשים<b>שעושים רושם</b></h2>
     <div class="grid" id="grid"><button data-r class="card" type="button" data-i="0" aria-haspopup="dialog"><div class="photo"><img src="assets/p12.jpg" alt="מגש פירות 12" loading="lazy"></div><div class="info"><div><div class="name">מגש פירות 12</div><div class="price"><bdi dir="ltr">250 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></button><button data-r class="card" type="button" data-i="1" aria-haspopup="dialog"><div class="photo"><img src="assets/p14.jpg" alt="מגש פירות 14" loading="lazy"></div><div class="info"><div><div class="name">מגש פירות 14</div><div class="price"><bdi dir="ltr">350 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></button><button data-r class="card" type="button" data-i="2" aria-haspopup="dialog"><div class="photo"><img src="assets/p16.jpg" alt="מגש פירות 16" loading="lazy"></div><div class="info"><div><div class="name">מגש פירות 16</div><div class="price"><bdi dir="ltr">450 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></button><button data-r class="card" type="button" data-i="3" aria-haspopup="dialog"><div class="photo"><img src="assets/tiered.jpg" alt="מגש מדרגות" loading="lazy"></div><div class="info"><div><div class="name">מגש מדרגות</div><div class="price"><bdi dir="ltr">550–1200 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></button><button data-r class="card" type="button" data-i="4" aria-haspopup="dialog"><div class="photo"><img src="assets/combined.jpg" alt="מגש משולב" loading="lazy"></div><div class="info"><div><div class="name">מגש משולב</div><div class="price"><bdi dir="ltr">800–1100 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></button><button data-r class="card" type="button" data-i="5" aria-haspopup="dialog"><div class="photo"><img src="assets/oval.jpg" alt="מגש מחולק אובלי" loading="lazy"></div><div class="info"><div><div class="name">מגש מחולק אובלי</div><div class="price"><bdi dir="ltr">350 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></button><button data-r class="card extra" type="button" data-i="6" aria-haspopup="dialog"><div class="photo"><img src="assets/choc.jpg" alt="פירות ושוקולד" loading="lazy"></div><div class="info"><div><div class="name">פירות ושוקולד</div><div class="price"><bdi dir="ltr">300–450 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></button><button data-r class="card extra" type="button" data-i="7" aria-haspopup="dialog"><div class="photo"><img src="assets/nuts.jpg" alt="פירות ופיצוחים" loading="lazy"></div><div class="info"><div><div class="name">פירות ופיצוחים</div><div class="price"><bdi dir="ltr">450–550 ₪</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></button><button data-r class="card extra" type="button" data-i="8" aria-haspopup="dialog"><div class="photo"><img src="assets/wine.jpg" alt="פירות ויין" loading="lazy"></div><div class="info"><div><div class="name">פירות ויין</div><div class="price"><bdi dir="rtl">לפי תקציב</bdi></div></div><span class="circ" aria-hidden="true"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></div></button></div>
@@ -482,7 +487,7 @@ header.header{transition:box-shadow .3s}
   </div>
 </section>
 
-<section class="wrap section" id="story">
+<section class="w-story section" id="story">
   <div class="story">
     <div class="txt" data-r>
       <h2 class="t2" data-r>הסיפור<b>שלנו</b></h2>
@@ -502,7 +507,7 @@ header.header{transition:box-shadow .3s}
   <div class="marquee rev"><img src="assets/client-clalit.png" alt="כללית"><img src="assets/client-sheerit-israel.png" alt="שארית ישראל"><img src="assets/client-ateret-shlomo.png" alt="עטרת שלמה"><img src="assets/client-hatzalah.png" alt="איחוד הצלה"><img src="assets/client-zaka.png" alt="זק״א"><img src="assets/client-leumit.png" alt="לאומית"><img src="assets/client-meuhedet.png" alt="מאוחדת"><img src="assets/client-jda.png" alt="הרשות לפיתוח ירושלים"><img src="assets/client-bnei-brak.png" alt="עיריית בני ברק"><img src="assets/client-israel-bar.png" alt="לשכת עורכי הדין"><img src="assets/client-kol-hai.png" alt="קול חי"><img src="assets/client-yated.png" alt="יתד נאמן"><img src="assets/client-clalit.png" alt="כללית"><img src="assets/client-sheerit-israel.png" alt="שארית ישראל"><img src="assets/client-ateret-shlomo.png" alt="עטרת שלמה"><img src="assets/client-hatzalah.png" alt="איחוד הצלה"><img src="assets/client-zaka.png" alt="זק״א"><img src="assets/client-leumit.png" alt="לאומית"><img src="assets/client-meuhedet.png" alt="מאוחדת"><img src="assets/client-jda.png" alt="הרשות לפיתוח ירושלים"><img src="assets/client-bnei-brak.png" alt="עיריית בני ברק"><img src="assets/client-israel-bar.png" alt="לשכת עורכי הדין"><img src="assets/client-kol-hai.png" alt="קול חי"><img src="assets/client-yated.png" alt="יתד נאמן"></div>
 </section>
 
-<section class="wrap section" aria-label="המלצות">
+<section class="w-rev section" aria-label="המלצות">
   <div class="rev-row">
     <div class="featured">
       <h2 class="t2" data-r>הרגעים שלכם,<b>ההשראה שלנו</b></h2>
@@ -522,7 +527,7 @@ header.header{transition:box-shadow .3s}
   </div>
 </section>
 
-<section class="wrap section" id="faq">
+<section class="w-faq section" id="faq">
   <div class="faq-inner">
     <h2 class="t2" data-r>שאלות<b>נפוצות</b></h2>
     <div class="acc" data-r><div class="qa open"><button aria-expanded="true"><span class="q">איך מזמינים?</span><span class="sg" aria-hidden="true">–</span></button><p class="a">בוחרים מוצר ופונים אלינו בוואטסאפ או בטלפון 058-7688988. יחד נסגור את הפרטים, התוספות והמשלוח.</p></div><div class="qa"><button aria-expanded="false"><span class="q">לאן מגיעים המשלוחים וכמה זה עולה?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים: אזורי משלוח ועלויות]</p></div><div class="qa"><button aria-expanded="false"><span class="q">כמה זמן מראש צריך להזמין?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים: זמן הזמנה מראש]</p></div><div class="qa"><button aria-expanded="false"><span class="q">אפשר לשלב מתנה אישית?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים]</p></div><div class="qa"><button aria-expanded="false"><span class="q">אפשר לצרף ברכה מודפסת?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">[להשלים]</p></div><div class="qa"><button aria-expanded="false"><span class="q">מה הכשרות של המוצרים?</span><span class="sg" aria-hidden="true">+</span></button><p class="a">כל המוצרים בכשרות בד״ץ העדה החרדית.</p></div></div>
@@ -639,7 +644,7 @@ header.header{transition:box-shadow .3s}
   // more products
   var grid=document.getElementById('grid'),mb2=document.getElementById('moreBtn');
   mb2.addEventListener('click',function(){var all=grid.classList.toggle('all');mb2.setAttribute('aria-expanded',all?'true':'false');mb2.textContent=all?'הצג פחות':'לצפייה בעוד מוצרים';
-    if(all){var first=grid.querySelector('.extra');if(first)first.focus({preventScroll:true})}else{grid.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'})}});
+    if(!all){grid.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'})}});
   // form
   var sel=document.getElementById('f3');sel.addEventListener('change',function(){sel.classList.add('chosen')});
   document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();
